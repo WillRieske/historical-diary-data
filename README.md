@@ -10,7 +10,8 @@ notes-manager indexer reads. Code: `notes-manager`. Design: its
   adapter could not classify on its own.
 - `notes/pepys/` holds Pepys's words, one file per day. `notes/wheatley/` holds the
   editors' notes for that day, each anchored to where it stood in the diary text.
-- `reports/adapter-pepys.md` lists what the adapter read and every decision it applied.
+- `reports/adapter-pepys.md` lists what the adapter read and every decision it applied;
+  `reports/adapter-pepys-findings.csv` is the same findings table for a spreadsheet.
 
 Rebuild with `uv run python scripts/build_diary_corpus.py adapt --data-root ../diary-data
 --source pepys` from `notes-manager`.
