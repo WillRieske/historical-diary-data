@@ -1,0 +1,195 @@
+- line: 2518
+  decision: editor
+  starts_with: “Jan. 20th.  Then there went o
+  reason: Braybrooke's note quoting a contemporary diary, indented after the 20th Jan entry (line 2512-2516); signed --B. at line 2531
+- line: 2523
+  decision: editor
+  starts_with: “Jan. 21st.  Because the Speak
+  reason: Continuation of the same quotation (Jan. 21st) from the editor's source; ends --Rugge's 'Diurnal.'--B.
+- line: 2530
+  decision: editor
+  starts_with: “Monk under a hood, not well u
+  reason: Verse quoted in the editor's Jan. 21st passage, signed 'Rugge's Diurnal'--B.
+- line: 5432
+  decision: text
+  starts_with: “SIR,
+  reason: Pepys copies the letter he sent to Doling ('I sent a copy ... in this letter', line 5428)
+- line: 5434
+  decision: text
+  starts_with: “He that can fancy a fleet (li
+  reason: Body of Pepys's letter to Doling, continuing line 5432
+- line: 5440
+  decision: text
+  starts_with: “Your humble servant.”
+  reason: Close of Pepys's letter to Doling
+- line: 5452
+  decision: text
+  starts_with: “May it please your Most Excel
+  reason: Pepys recounting Lord Montagu's letter to the King ('is thus', line 5449)
+- line: 5454
+  decision: text
+  starts_with: “That he yesterday received fr
+  reason: Body of the same letter as Pepys recalls it
+- line: 5480
+  decision: text
+  starts_with: “Your most loyall, dutifull, f
+  reason: Close of the same letter, still Pepys's recollection
+- line: 6378
+  decision: accept
+  starts_with: On Saturday, October 11th, 165
+  reason: Editor's note opens with [ at line 6378 and runs to the next entry; whole block is the editor's, closing ] missing
+- line: 7479
+  decision: accept
+  starts_with: A list of the Officers of the
+  reason: Editor's bracketed list of Admiralty officers from a Pepysian MS; whole block is the editor's, closing ] missing
+- line: 12418
+  decision: accept
+  starts_with: “A Proclamation for restraint
+  reason: Editor's note on the Lent proclamation; the closing ] is present but follows a hanging-indent line, whole block is the editor's
+- line: 13607
+  decision: text
+  starts_with: CORONACION DAY.
+  reason: Pepys's own heading CORONACION DAY. inside his entry (line 13605 sentence continues 'and')
+- line: 17181
+  decision: entry
+  starts_with: 4th. At the office
+  reason: 'Source typo: a 4th between the 13th (line 17150) and the 15th (line 17194); read as 14th'
+  day: '1661-11-14'
+- line: 20374
+  decision: entry
+  starts_with: 10th. Sir W. Pen
+  reason: 'Source typo: a 10th between the 19th (line 20335) and the 21st (line 20397); read as 20th, May 1662'
+  day: '1662-05-20'
+- line: 21433
+  decision: text
+  starts_with: OBSERVATIONS.
+  reason: Pepys's own heading OBSERVATIONS. opening his year-end review, followed by his prose
+- line: 26369
+  decision: editor
+  starts_with: “Branle.  Espece de danse de p
+  reason: Editor's gloss on 'Bransle' citing the Dictionnaire de l'Academie and Shakespeare
+- line: 26375
+  decision: editor
+  starts_with: “My grave Lord Keeper led the
+  reason: Editor's quotation (Gray, 'A Long Story') illustrating the same gloss
+- line: 32159
+  decision: accept
+  starts_with: Paternoster Row, now famous as
+  reason: Editor's note on Paternoster Row quoting Strype; whole block is the editor's, closing ] present after a hanging-indent line
+- line: 37253
+  decision: text
+  starts_with: MY LORD,
+  reason: Pepys's letter to Lord Sandwich, introduced at line 37252 as his own advice
+- line: 37255
+  decision: text
+  starts_with: I do verily hope that neither
+  reason: Body of Pepys's letter, signed S. P. at line 37308
+- line: 37275
+  decision: text
+  starts_with: People of all conditions, my L
+  reason: Continuation of Pepys's letter
+- line: 37289
+  decision: text
+  starts_with: Another sort, and those the mo
+  reason: Continuation of Pepys's letter
+- line: 37298
+  decision: text
+  starts_with: Lastly, my Lord, I find a gene
+  reason: Continuation of Pepys's letter
+- line: 37308
+  decision: text
+  starts_with: Your Lordship’s most obedient
+  reason: Signature S. P. closing Pepys's letter
+- line: 37312
+  decision: text
+  starts_with: MY LORD,
+  reason: Pepys's covering note enclosed with the letter ('the foregoing letter was sealed up', line 37310)
+- line: 37314
+  decision: text
+  starts_with: If this finds your Lordship ei
+  reason: Body of Pepys's covering note
+- line: 37319
+  decision: text
+  starts_with: Your Lordship’s most obedient
+  reason: Signature S. P. closing the covering note
+- line: 37321
+  decision: text
+  starts_with: November 17, 1663.
+  reason: Date line of Pepys's covering note, between his signature and postscript
+- line: 37323
+  decision: text
+  starts_with: My servant hath my directions
+  reason: Pepys's postscript to the covering note
+- line: 44061
+  decision: text
+  starts_with: Dr. Burnett’s advice to mee.
+  reason: Heading of the physician's prescription Pepys copied into the Diary
+- line: 44063
+  decision: text
+  starts_with: The Originall is fyled among m
+  reason: Pepys's own remark on the prescription
+- line: 44065
+  decision: text
+  starts_with: Take of ye Rootes of Marsh-Mal
+  reason: Prescription text Pepys copied in
+- line: 44075
+  decision: text
+  starts_with: Dissolve one spoonefull of thi
+  reason: Prescription text Pepys copied in
+- line: 44078
+  decision: text
+  starts_with: Morning and evening swallow ye
+  reason: Prescription text Pepys copied in
+- line: 44081
+  decision: text
+  starts_with: If you are bound or have a fit
+  reason: Prescription text Pepys copied in
+- line: 44084
+  decision: text
+  starts_with: Old Canary or Malaga wine you
+  reason: Last prescription line; its bracketed '[From a slip of paper inserted in the Diary]' is the editor's tag but the paragraph is the slip's text Pepys inserted
+- line: 47924
+  decision: entry
+  starts_with: 5th. Up, and in Sir
+  reason: 'Source typo: a second 5th between the 5th (line 47901) and the 7th (line 47954); read as 6th, December 1664'
+  day: '1664-12-06'
+- line: 52012
+  decision: text
+  starts_with: VICTORY OVER THE DUTCH, JUNE 3
+  reason: Pepys's own heading for the victory news he wrote out ('the sum of the newes is:', line 52009)
+- line: 53730
+  decision: text
+  starts_with: Voyci un Corps mort, Royde com
+  reason: Charm Pepys reports from Mr. Brisband ('The words these:', line 53728)
+- line: 60143
+  decision: text
+  starts_with: Hic facet primus hujus sentent
+  reason: Epitaph Pepys read on Sir H. Wotton's stone ('with this Epitaph', line 60141)
+- line: 62497
+  decision: text
+  starts_with: THE FIGHT.
+  reason: Pepys's own heading for his account of the fight, followed by his prose
+- line: 67255
+  decision: text
+  starts_with: Royal Ayde....................
+  reason: Figures Pepys inserts ('as I will insert here', line 67253)
+- line: 67268
+  decision: text
+  starts_with: The whole charge of the Navy,
+  reason: Continuation of the figures Pepys inserts
+- line: 67271
+  decision: text
+  starts_with: So what is become of all this
+  reason: Continuation of the figures Pepys inserts
+- line: 67296
+  decision: text
+  starts_with: Memorandum.  I had taken my Jo
+  reason: Pepys's own Memorandum about when he wrote up the Journal
+- line: 69368
+  decision: text
+  starts_with: “I doubt not of your lordship’
+  reason: Pepys's letter to Lord Bruncker ('I put into a letter ... thus:--', line 69365)
+- line: 101649
+  decision: text
+  starts_with: May 31, 1669.
+  reason: The diary's closing date line, followed by END OF THE DIARY. (line 101652)

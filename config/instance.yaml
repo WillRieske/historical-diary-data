@@ -1,0 +1,3 @@
+# Portfolio spec section 4.3: this instance holds public text only. Ingest refuses any
+# document that does not declare `classification: public`.
+classification: public

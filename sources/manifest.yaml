@@ -1,0 +1,6 @@
+- source: pepys
+  ebook: 4200
+  url: https://www.gutenberg.org/cache/epub/4200/pg4200.txt
+  file: sources/pg4200.txt
+  sha256: 1d8c7943d9159e4e40d98e5fc454c4d771951956863048bfdda9e92fb71f58a1
+  fetched: '2026-10-16'
