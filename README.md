@@ -1,4 +1,4 @@
-# diary-data
+# historical-diary-data
 
 The public data repo of a notes-manager instance: Samuel Pepys's diary and its editors'
 notes, from Project Gutenberg eBook #4200 (Wheatley's 1893 edition), as day notes the
@@ -13,7 +13,7 @@ notes-manager indexer reads. Code: `notes-manager`. Design: its
 - `reports/adapter-pepys.md` lists what the adapter read and every decision it applied;
   `reports/adapter-pepys-findings.csv` is the same findings table for a spreadsheet.
 
-Rebuild with `uv run python scripts/build_diary_corpus.py adapt --data-root ../diary-data
+Rebuild with `uv run python scripts/build_diary_corpus.py adapt --data-root ../historical-diary-data
 --source pepys` from `notes-manager`.
 
 ## Licence and attribution
