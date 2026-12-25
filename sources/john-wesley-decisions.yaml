@@ -1,0 +1,434 @@
+- line: 842
+  kind: orphan_text
+  decision: accept
+  starts_with: The first entry in Wesley's
+  reason: Parker's introduction and the 1732 letter Parker prints before the first entry; they belong to no day, so they stay in the adapter report only
+- line: 1294
+  kind: rejected_heading
+  decision: entry
+  day: '1736-12-22'
+  starts_with: Wednesday, December 23.--Mr.
+  reason: 'Misprinted day: 23 December 1736 was a Thursday; the printed Wednesday was the 22nd'
+- line: 1386
+  kind: editorial_voice
+  decision: text
+  starts_with: '"You, and each of you, are h'
+  reason: The warrant for Wesley's arrest, which he copies into his diary; his name is in the quoted document
+- line: 1434
+  kind: footnote
+  decision: accept
+  starts_with: '"If you offer yourself at th'
+  reason: A transcriber's mark in the CCEL text with no footnote behind it; the mark is left out and Wesley's words stand as printed
+- line: 1439
+  kind: editorial_voice
+  decision: text
+  starts_with: '"John Wesley'
+  reason: Wesley's signature under the note to Mrs. Williamson that he copies into his diary
+- line: 1486
+  kind: editorial_voice
+  decision: text
+  starts_with: Herein they asserted, upon o
+  reason: Wesley's own account of the grand jury's presentments, quoting how they name him
+- line: 1535
+  kind: editorial_voice
+  decision: text
+  starts_with: '"Whereas two presentments ha'
+  reason: The paper to the Trustees that Wesley copies into his diary; his name is in the quoted document
+- line: 1785
+  kind: indented
+  decision: entry
+  day: '1738-01-28'
+  starts_with: Saturday, 28.--Was another c
+  reason: An entry heading whose first line CCEL indented one space too far; the Saturday before Sunday 29 January 1738
+- line: 1818
+  kind: footnote
+  decision: text
+  starts_with: '[1] I am not sure of this.'
+  reason: Wesley's own later note on his words 'never myself converted to God', not a transcriber's footnote
+- line: 2252
+  kind: editorial_voice
+  decision: editor
+  starts_with: '[The next three months Wesle'
+  reason: Parker's bracketed bridge over the months he left out
+- line: 2529
+  kind: inferred_date
+  decision: entry
+  day: '1739-06-11'
+  starts_with: Monday, 1.--I received a pre
+  reason: 'Misprinted day: the heading reads 1 for 11. Monday 11 June 1739 follows Tuesday 5 June and precedes Wednesday 13 June'
+- line: 2689
+  kind: rejected_heading
+  decision: entry
+  day: '1739-07-13'
+  starts_with: Friday, 23.--On Friday, in t
+  reason: 'Misprinted day: the heading reads 23 for 13. Friday 13 July 1739 follows Saturday 7 July and precedes Tuesday 17 July'
+- line: 3416
+  kind: rejected_heading
+  decision: entry
+  day: '1742-03-19'
+  starts_with: Friday, March 10.--I rode on
+  reason: 'Misprinted day: 10 March 1742 was a Wednesday; Friday the 19th precedes Sunday 21 March'
+- line: 3500
+  kind: editorial_voice
+  decision: text
+  starts_with: He presently gave me to know
+  reason: Wesley's own narrative of the talk on the road to Newport-Pagnell; his name is in the other man's speech
+- line: 3516
+  kind: editorial_voice
+  decision: text
+  starts_with: Observing the people, when I
+  reason: Wesley's own narrative at Newcastle; he quotes himself giving his name
+- line: 3634
+  kind: rejected_heading
+  decision: entry
+  day: '1742-07-23'
+  starts_with: Friday, 23.--About three in
+  reason: 'No month printed: his mother''s last day was Friday 23 July 1742, between 13 June and 1 August'
+- line: 3716
+  kind: unmatched_heading
+  decision: text
+  starts_with: February 6, 1711-12
+  reason: The date line of Susanna Wesley's letter of 1711-12, which Wesley copies; not an entry heading
+- line: 3737
+  kind: footnote
+  decision: accept
+  starts_with: '"This was the beginning of m'
+  reason: A transcriber's mark in the CCEL text with no footnote behind it; the mark is left out and Wesley's words stand as printed
+- line: 3743
+  kind: footnote
+  decision: accept
+  starts_with: '"But soon after you went to'
+  reason: A transcriber's mark in the CCEL text with no footnote behind it; the mark is left out and Wesley's words stand as printed
+- line: 3809
+  kind: unmatched_heading
+  decision: text
+  starts_with: July 24, 1732
+  reason: The date line of his mother's letter of 1732, which Wesley copies; not an entry heading
+- line: 3887
+  kind: footnote
+  decision: accept
+  starts_with: '"Whenever a child is correct'
+  reason: A transcriber's mark in the CCEL text with no footnote behind it; the mark is left out and Wesley's words stand as printed
+- line: 4175
+  kind: rejected_heading
+  decision: entry
+  day: '1743-03-22'
+  starts_with: Tuesday, 22.--I went to Sout
+  reason: 'No month printed: Tuesday 22 March 1743 in the full Journal (Curnock), between 1 January and Good Friday, 1 April'
+- line: 4480
+  kind: editorial_voice
+  decision: text
+  starts_with: We rode to Launceston that d
+  reason: Wesley's own narrative at Sticklepath; his name is in the question put to him
+- line: 4903
+  kind: indented
+  decision: text
+  starts_with: '"I am,'
+  reason: A closing line of Wesley's note to Robert Young, set to the right as a letter's close
+- line: 4905
+  kind: indented
+  decision: text
+  starts_with: '"Your real friend,'
+  reason: A closing line of Wesley's note to Robert Young, set to the right as a letter's close
+- line: 4907
+  kind: indented
+  decision: text
+  starts_with: '"John Wesley"'
+  reason: Wesley's signature under his note to Robert Young, set to the right
+- line: 5169
+  kind: editorial_voice
+  decision: text
+  starts_with: As soon as I came within sig
+  reason: Wesley's own narrative at Tolcarn; his name is in the speech he reports
+- line: 5180
+  kind: editorial_voice
+  decision: text
+  starts_with: One of them appeared extreme
+  reason: Wesley's own narrative at Tolcarn; he quotes his own name
+- line: 5329
+  kind: footnote
+  decision: accept
+  starts_with: '"Sir,--My not waiting upon y'
+  reason: A transcriber's mark in the CCEL text with no footnote behind it; the mark is left out and Wesley's words stand as printed
+- line: 5463
+  kind: indented
+  decision: text
+  starts_with: '"Sir,'
+  reason: The salutation closing Wesley's letter to the mayor of Newcastle, set in from the margin
+- line: 5479
+  kind: inferred_date
+  decision: accept
+  starts_with: Tuesday, 5.--In the evening
+  reason: 'No month printed: Tuesday 5 November 1745, the bonfire night he describes at Leeds, follows 27 October'
+- line: 6267
+  kind: inferred_date
+  decision: accept
+  starts_with: 14.--(Being Whit-Sunday). Ou
+  reason: 'No weekday or month printed: Whit Sunday 1749 was 14 May (Easter was 26 March, old style), two days after the entry of 12 May'
+- line: 7016
+  kind: rejected_heading
+  decision: entry
+  day: '1751-01-30'
+  starts_with: 1751. Wednesday, January 10.
+  reason: 'Misprinted day: 10 January 1751 was a Thursday; Wednesday the 30th is the day before the Convocation of Thursday 31 January'
+- line: 7194
+  kind: inferred_date
+  decision: entry
+  day: '1752-04-22'
+  starts_with: Wednesday, 2.--I rode to Gri
+  reason: 'Misprinted day: the heading reads 2 for 22. Wednesday 22 April 1752 follows Thursday 16 April and precedes Friday 24 April'
+- line: 7329
+  kind: inferred_date
+  decision: accept
+  starts_with: Sunday, 8.--We were called e
+  reason: 'No month printed: Sunday 8 October 1752 follows Saturday 23 September and precedes Monday 9 October'
+- line: 7347
+  kind: inferred_date
+  decision: entry
+  day: '1752-10-11'
+  starts_with: Wednesday, 1..--I rode to Co
+  reason: 'Misprinted day: the heading reads 1 for 11. Wednesday 11 October 1752 follows Tuesday 10 October and precedes Friday 13 October'
+- line: 7366
+  kind: rejected_heading
+  decision: entry
+  day: '1752-10-29'
+  starts_with: Sunday, 24, was a useful day
+  reason: 'Misprinted day: the full Journal (Curnock) has ''Sunday the 29th''; 24 October 1752 was a Tuesday, and the 29th follows his week at Bristol after Saturday 14 October'
+- line: 7964
+  kind: editorial_voice
+  decision: text
+  starts_with: I had given no notice of pre
+  reason: Wesley's own narrative; his name is in the words he reports
+- line: 8106
+  kind: footnote
+  decision: accept
+  starts_with: Friday, February 6.--The fas
+  reason: A transcriber's mark in the CCEL text with no footnote behind it; the mark is left out and Wesley's words stand as printed
+- line: 8221
+  kind: inferred_date
+  decision: entry
+  day: '1756-03-31'
+  starts_with: Wednesday, 21.--In conversin
+  reason: 'Misprinted day: the heading reads 21 for 31. Wednesday 31 March 1756 follows Monday 29 March and precedes Thursday 1 April'
+- line: 8641
+  kind: rejected_heading
+  decision: entry
+  day: '1757-09-02'
+  starts_with: Friday, September 7.--I rode
+  reason: 'Misprinted day: 7 September 1757 was a Wednesday; Friday the 2nd precedes Sunday 4 September'
+- line: 8782
+  kind: indented
+  decision: entry
+  day: '1758-03-06'
+  starts_with: Monday, March 6 (London).--I
+  reason: An entry heading whose first line CCEL indented one space too far; Monday 6 March 1758 by its own words
+- line: 9225
+  kind: indented
+  decision: entry
+  day: '1759-10-01'
+  starts_with: Monday, October 1 (Bristol).
+  reason: An entry heading whose first line CCEL indented one space too far; Monday 1 October 1759 by its own words
+- line: 9250
+  kind: indented
+  decision: entry
+  day: '1759-11-17'
+  starts_with: Saturday, November 17 (Londo
+  reason: An entry heading whose first line CCEL indented one space too far; Saturday 17 November 1759 by its own words
+- line: 9322
+  kind: indented
+  decision: entry
+  day: '1760-01-16'
+  starts_with: 1760. Wednesday, January 16.
+  reason: An entry heading whose first line CCEL indented one space too far; Wednesday 16 January 1760 by its own words
+- line: 9328
+  kind: footnote
+  decision: accept
+  starts_with: Monday, April 21.--In riding
+  reason: A transcriber's mark in the CCEL text with no footnote behind it; the mark is left out and Wesley's words stand as printed
+- line: 9544
+  kind: editorial_voice
+  decision: text
+  starts_with: '"John Wesley."'
+  reason: Wesley's signature under his letter to the London Chronicle, which he copies
+- line: 9613
+  kind: footnote
+  decision: accept
+  starts_with: Tuesday, 5.--I accepted the
+  reason: A transcriber's mark in the CCEL text with no footnote behind it; the mark is left out and Wesley's words stand as printed
+- line: 9627
+  kind: indented
+  decision: entry
+  day: '1761-05-11'
+  starts_with: Monday, 11.--I took my leave
+  reason: An entry heading whose first line CCEL indented one space too far; Monday 11 May 1761 follows Wednesday 6 May
+- line: 9667
+  kind: footnote
+  decision: accept
+  starts_with: Friday, 19.--It was hard wor
+  reason: A transcriber's mark in the CCEL text with no footnote behind it; the mark is left out and Wesley's words stand as printed
+- line: 9868
+  kind: rejected_heading
+  decision: entry
+  day: '1761-12-25'
+  starts_with: Friday, 25 (London).--We beg
+  reason: 'No month printed: Friday 25 December 1761, Christmas Day, follows 14 November'
+- line: 9911
+  kind: footnote
+  decision: accept
+  starts_with: Wednesday, 31.--Having been
+  reason: A transcriber's mark in the CCEL text with no footnote behind it; the mark is left out and Wesley's words stand as printed
+- line: 10149
+  kind: unmatched_heading
+  decision: entry
+  day: '1762-09-15'
+  starts_with: Widnesday, 15.--The more I c
+  reason: 'Misspelled weekday (''Widnesday''): Wednesday 15 September 1762 follows Sunday 5 September'
+- line: 10242
+  kind: footnote
+  decision: accept
+  starts_with: Friday, 27.--I set out for E
+  reason: A transcriber's mark in the CCEL text with no footnote behind it; the mark is left out and Wesley's words stand as printed
+- line: 10331
+  kind: editorial_voice
+  decision: apparatus
+  starts_with: Wesley Praises Wales
+  reason: Parker's section title, caught because it names Wesley; dropped like his other titles
+- line: 11206
+  kind: rejected_heading
+  decision: entry
+  day: '1766-09-02'
+  starts_with: Tuesday, 7.--Being invited t
+  reason: 'Misprinted day: 7 September 1766 was a Sunday and has its own entry; Tuesday the 2nd follows Monday 1 September'
+- line: 11368
+  kind: editorial_voice
+  decision: text
+  starts_with: '"John Wesley."'
+  reason: Wesley's signature under a letter he copies
+- line: 11402
+  kind: indented
+  decision: entry
+  day: '1767-11-23'
+  starts_with: Monday, November 23.--I went
+  reason: An entry heading whose first line CCEL indented one space too far; Monday 23 November 1767 by its own words
+- line: 11594
+  kind: indented
+  decision: entry
+  day: '1768-04-26'
+  starts_with: Tuesday, 26.--I came to Aber
+  reason: An entry heading that CCEL indented one space too far; Tuesday 26 April 1768 follows the entries before it
+- line: 11870
+  kind: rejected_heading
+  decision: entry
+  day: '1769-06-27'
+  starts_with: Tuesday, June 37.--[From a l
+  reason: 'Misprinted day: ''June 37'' for 27. Tuesday 27 June 1769 precedes Monday 3 July'
+- line: 12149
+  kind: indented
+  decision: apparatus
+  starts_with: Where Are the Highlands?
+  reason: Parker's section title ending in a question mark; dropped like his other titles
+- line: 12240
+  kind: footnote
+  decision: accept
+  starts_with: Thursday, 2.--Some friends f
+  reason: A transcriber's mark in the CCEL text with no footnote behind it; the mark is left out and Wesley's words stand as printed
+- line: 12785
+  kind: inferred_date
+  decision: accept
+  starts_with: Tuesday, 5.--In the evening
+  reason: 'No month printed: Tuesday 5 May 1772, at Arbroath, follows Wednesday 29 April'
+- line: 12896
+  kind: indented
+  decision: apparatus
+  starts_with: Good or Bad Spirits?
+  reason: Parker's section title ending in a question mark; dropped like his other titles
+- line: 13045
+  kind: rejected_heading
+  decision: entry
+  day: '1773-03-22'
+  starts_with: Monday, 27.--The captain was
+  reason: 'Misprinted day: the heading reads 27 for 22. Monday 22 March 1773 is the day before Tuesday 23 March'
+- line: 13393
+  kind: editorial_voice
+  decision: text
+  starts_with: Before the Sheriff, Archibal
+  reason: Wesley's own account of the Edinburgh warrant, quoting how it names him
+- line: 13400
+  kind: editorial_voice
+  decision: text
+  starts_with: But why does he incarcerate
+  reason: Wesley's own comment on the warrant; he names himself in the third person for effect
+- line: 13571
+  kind: inferred_date
+  decision: accept
+  starts_with: Sunday, 13.--After a day of
+  reason: 'No month printed: Sunday 13 November 1774 follows Monday 31 October'
+- line: 13748
+  kind: editorial_voice
+  decision: text
+  starts_with: '"John Wesley."'
+  reason: Wesley's signature under a letter he copies
+- line: 13993
+  kind: rejected_heading
+  decision: entry
+  day: '1777-05-14'
+  starts_with: Wednesday, May 24.--At eleve
+  reason: 'Misprinted day: the full Journal (Curnock) has Wednesday 14 May; 24 May 1777 was a Saturday'
+- line: 14106
+  kind: indented
+  decision: apparatus
+  starts_with: Are the Methodists a Fallen
+  reason: Parker's section title ending in a question mark; dropped like his other titles
+- line: 14108
+  kind: footnote
+  decision: accept
+  starts_with: '"But how can this question b'
+  reason: A transcriber's mark in the CCEL text with no footnote behind it; the mark is left out and Wesley's words stand as printed
+- line: 14127
+  kind: rejected_heading
+  decision: entry
+  day: '1777-11-24'
+  starts_with: Monday, November 14.--Having
+  reason: 'Misprinted day: the full Journal (Curnock) has Monday 24 November; 14 November 1777 was a Friday'
+- line: 14141
+  kind: rejected_heading
+  decision: entry
+  day: '1778-02-27'
+  starts_with: 1778. Friday, January 27, wa
+  reason: 'Misprinted month: the national fast was Friday 27 February 1778; 27 January was a Tuesday'
+- line: 14204
+  kind: footnote
+  decision: accept
+  starts_with: Monday, 2.--I went to Chatha
+  reason: A transcriber's mark in the CCEL text with no footnote behind it; the mark is left out and Wesley's words stand as printed
+- line: 14800
+  kind: inferred_date
+  decision: accept
+  starts_with: Sunday, 2.--Mr. Collins inte
+  reason: 'No month printed: Sunday 2 June 1782 follows Friday 31 May'
+- line: 15369
+  kind: rejected_heading
+  decision: entry
+  day: '1784-11-20'
+  starts_with: Saturday, November 21 (Londo
+  reason: 'Misprinted day: 21 November 1784 was a Sunday; the printed Saturday was the 20th'
+- line: 15505
+  kind: editorial_voice
+  decision: editor
+  starts_with: The remainder of this journa
+  reason: Parker's note that the rest was not published in Wesley's lifetime
+- line: 15801
+  kind: inferred_date
+  decision: accept
+  starts_with: Saturday, March 1.--(Being L
+  reason: Saturday 1 March 1788, a leap year by his own words
+- line: 16037
+  kind: inferred_date
+  decision: accept
+  starts_with: Monday, 5.--At the earnest d
+  reason: 'No month printed: Monday 5 January 1789 follows 15 December 1788'
+- line: 16169
+  kind: editorial_voice
+  decision: text
+  starts_with: than this lively and elegant
+  reason: Wesley's own remarks on the Life of Mrs. Bellamy

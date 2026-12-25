@@ -1,3 +1,9 @@
+- source: john-wesley
+  ebook: null
+  url: https://ccel.org/ccel/w/wesley/journal/cache/journal.txt
+  file: sources/ccel-wesley.txt
+  sha256: dac4f76912edc82128f13a10db7e38b8882ecfce4163931fcb2171d1b21341a3
+  fetched: '2026-12-24'
 - source: pepys
   ebook: 4200
   url: https://www.gutenberg.org/cache/epub/4200/pg4200.txt
