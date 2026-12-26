@@ -45,11 +45,22 @@
   decision: text
   starts_with: '[1] I am not sure of this.'
   reason: Wesley's own later note on his words 'never myself converted to God', not a transcriber's footnote
+- line: 2185
+  kind: unmatched_heading
+  decision: entry
+  day: '1738-05-22'
+  starts_with: Monday, Tuesday, and Wednesd
+  reason: 'A heading that names three days and prints no number: Monday 22 to Wednesday 24 May 1738, after Friday 19 May and before the 24th; filed under the first day'
 - line: 2252
   kind: editorial_voice
   decision: editor
   starts_with: '[The next three months Wesle'
   reason: Parker's bracketed bridge over the months he left out
+- line: 2269
+  kind: run_on_heading
+  decision: accept
+  starts_with: Sunday, 5, in the morning, a
+  reason: A day named inside a sentence that takes its verb from the words before it; the sentence stays whole in the note for 1738-11-03
 - line: 2529
   kind: inferred_date
   decision: entry
@@ -62,12 +73,36 @@
   day: '1739-07-13'
   starts_with: Friday, 23.--On Friday, in t
   reason: 'Misprinted day: the heading reads 23 for 13. Friday 13 July 1739 follows Saturday 7 July and precedes Tuesday 17 July'
+- line: 3201
+  kind: run_on_heading
+  decision: entry
+  day: '1741-05-10'
+  starts_with: Sunday, 10. I was obliged to
+  reason: 'A day heading printed inside a paragraph: Sunday 10 May 1741 gets its own note'
+- line: 3265
+  kind: run_on_heading
+  decision: entry
+  day: '1741-07-12'
+  starts_with: Sunday, 12. While I was show
+  reason: 'A day heading printed inside a paragraph: Sunday 12 July 1741 gets its own note'
+- line: 3333
+  kind: run_on_heading
+  decision: entry
+  day: '1741-11-29'
+  starts_with: Sunday, 29. I thought I migh
+  reason: 'A day heading printed inside a paragraph: Sunday 29 November 1741 gets its own note'
 - line: 3416
   kind: rejected_heading
   decision: entry
   day: '1742-03-19'
   starts_with: Friday, March 10.--I rode on
   reason: 'Misprinted day: 10 March 1742 was a Wednesday; Friday the 19th precedes Sunday 21 March'
+- line: 3444
+  kind: run_on_heading
+  decision: entry
+  day: '1742-03-24'
+  starts_with: Wednesday, 24. I preached fo
+  reason: 'A day heading printed inside a paragraph: Wednesday 24 March 1742 gets its own note'
 - line: 3500
   kind: editorial_voice
   decision: text
@@ -109,6 +144,12 @@
   decision: accept
   starts_with: '"Whenever a child is correct'
   reason: A transcriber's mark in the CCEL text with no footnote behind it; the mark is left out and Wesley's words stand as printed
+- line: 4157
+  kind: run_on_heading
+  decision: entry
+  day: '1743-01-02'
+  starts_with: Sunday, 2. At five I preache
+  reason: 'A day heading printed inside a paragraph: Sunday 2 January 1743 gets its own note'
 - line: 4175
   kind: rejected_heading
   decision: entry
@@ -120,6 +161,12 @@
   decision: text
   starts_with: We rode to Launceston that d
   reason: Wesley's own narrative at Sticklepath; his name is in the question put to him
+- line: 4480
+  kind: run_on_heading
+  decision: entry
+  day: '1743-09-22'
+  starts_with: Thursday, 22. As we were rid
+  reason: 'A day heading printed inside a paragraph: Thursday 22 September 1743 gets its own note'
 - line: 4903
   kind: indented
   decision: text
@@ -145,6 +192,12 @@
   decision: text
   starts_with: One of them appeared extreme
   reason: Wesley's own narrative at Tolcarn; he quotes his own name
+- line: 5258
+  kind: run_on_heading
+  decision: entry
+  day: '1745-08-01'
+  starts_with: Thursday, August 1, and the
+  reason: 'A day heading printed inside a paragraph: Thursday 1 August 1745 gets its own note'
 - line: 5329
   kind: footnote
   decision: accept
@@ -160,11 +213,52 @@
   decision: accept
   starts_with: Tuesday, 5.--In the evening
   reason: 'No month printed: Tuesday 5 November 1745, the bonfire night he describes at Leeds, follows 27 October'
+- line: 5549
+  kind: run_on_heading
+  decision: entry
+  day: '1747-02-15'
+  starts_with: Sunday, 15. I was very weak
+  reason: 'A day heading printed inside a paragraph: Sunday 15 February 1747 gets its own note'
+- line: 5564
+  kind: run_on_heading
+  decision: entry
+  day: '1747-02-17'
+  starts_with: Tuesday, 17.  We set out as
+  reason: 'A day heading printed inside a paragraph: Tuesday 17 February 1747 gets its own note'
+- line: 5585
+  kind: inferred_date
+  decision: accept
+  starts_with: Wednesday, 18.--Our servant
+  reason: 'No month printed, and in a 28-day February the weekday also fits the same day of March. The entries on each side keep it in February: it follows the run-on days of 15-17 February 1747 on the road north, and 10 March follows'
+- line: 6193
+  kind: run_on_heading
+  decision: entry
+  day: '1749-04-08'
+  starts_with: Saturday, 8. I married my br
+  reason: 'A day heading printed inside a paragraph: Saturday 8 April 1749 gets its own note'
 - line: 6267
   kind: inferred_date
   decision: accept
   starts_with: 14.--(Being Whit-Sunday). Ou
   reason: 'No weekday or month printed: Whit Sunday 1749 was 14 May (Easter was 26 March, old style), two days after the entry of 12 May'
+- line: 6637
+  kind: run_on_heading
+  decision: entry
+  day: '1750-03-31'
+  starts_with: Saturday, 31. I determined t
+  reason: 'A day heading printed inside a paragraph: Saturday 31 March 1750 gets its own note'
+- line: 6960
+  kind: run_on_heading
+  decision: entry
+  day: '1750-09-28'
+  starts_with: Friday, 28. I heard the othe
+  reason: 'A day heading printed inside a paragraph: Friday 28 September 1750 gets its own note; the line holds a second day heading, which gets its own note too'
+- line: 6967
+  kind: run_on_heading
+  decision: entry
+  day: '1750-10-04'
+  starts_with: Thursday, 4. I revised Mr. L
+  reason: 'A day heading printed inside a paragraph: Thursday 4 October 1750 gets its own note'
 - line: 7016
   kind: rejected_heading
   decision: entry
@@ -177,6 +271,12 @@
   day: '1752-04-22'
   starts_with: Wednesday, 2.--I rode to Gri
   reason: 'Misprinted day: the heading reads 2 for 22. Wednesday 22 April 1752 follows Thursday 16 April and precedes Friday 24 April'
+- line: 7305
+  kind: run_on_heading
+  decision: entry
+  day: '1752-09-24'
+  starts_with: Sunday, 24. In the evening I
+  reason: 'A day heading printed inside a paragraph: Sunday 24 September 1752 gets its own note'
 - line: 7329
   kind: inferred_date
   decision: accept
@@ -194,6 +294,17 @@
   day: '1752-10-29'
   starts_with: Sunday, 24, was a useful day
   reason: 'Misprinted day: the full Journal (Curnock) has ''Sunday the 29th''; 24 October 1752 was a Tuesday, and the 29th follows his week at Bristol after Saturday 14 October'
+- line: 7419
+  kind: inferred_date
+  decision: accept
+  starts_with: Thursday, 15.--I visited Mr.
+  reason: 'No month printed, and in a 28-day February the weekday also fits the same day of March. The entries on each side keep it in February: Thursday 15 February 1753 follows the entries of early February in London'
+- line: 7592
+  kind: run_on_heading
+  decision: entry
+  day: '1753-07-27'
+  starts_with: Friday, 27. They severally p
+  reason: 'A day heading printed inside a paragraph: Friday 27 July 1753 gets its own note'
 - line: 7964
   kind: editorial_voice
   decision: text
@@ -210,6 +321,12 @@
   day: '1756-03-31'
   starts_with: Wednesday, 21.--In conversin
   reason: 'Misprinted day: the heading reads 21 for 31. Wednesday 31 March 1756 follows Monday 29 March and precedes Thursday 1 April'
+- line: 8442
+  kind: unmatched_heading
+  decision: entry
+  day: '1756-09-08'
+  starts_with: Wednesday and Thursday, I se
+  reason: 'A heading that names two days and prints no number: Wednesday 8 and Thursday 9 September 1756, after Monday 6 September; filed under the first day'
 - line: 8641
   kind: rejected_heading
   decision: entry
@@ -222,6 +339,24 @@
   day: '1758-03-06'
   starts_with: Monday, March 6 (London).--I
   reason: An entry heading whose first line CCEL indented one space too far; Monday 6 March 1758 by its own words
+- line: 9186
+  kind: run_on_heading
+  decision: entry
+  day: '1759-09-15'
+  starts_with: Saturday, 15. Having left or
+  reason: 'A day heading printed inside a paragraph: Saturday 15 September 1759 gets its own note'
+- line: 9196
+  kind: run_on_heading
+  decision: entry
+  day: '1759-09-19'
+  starts_with: Wednesday, 19, I preached at
+  reason: 'A day heading printed inside a paragraph, in a form the adapter cannot date alone (a comma or one hyphen after the number): Wednesday 19 September 1759, the day after the entry before it, gets its own note'
+- line: 9198
+  kind: run_on_heading
+  decision: entry
+  day: '1759-09-20'
+  starts_with: Thursday, 20. I strongly app
+  reason: 'A day heading printed inside a paragraph: Thursday 20 September 1759 gets its own note'
 - line: 9225
   kind: indented
   decision: entry
@@ -234,6 +369,12 @@
   day: '1759-11-17'
   starts_with: Saturday, November 17 (Londo
   reason: An entry heading whose first line CCEL indented one space too far; Saturday 17 November 1759 by its own words
+- line: 9303
+  kind: run_on_heading
+  decision: entry
+  day: '1759-12-12'
+  starts_with: Wednesday, 12. I began readi
+  reason: 'A day heading printed inside a paragraph: Wednesday 12 December 1759 gets its own note'
 - line: 9322
   kind: indented
   decision: entry
@@ -250,6 +391,12 @@
   decision: text
   starts_with: '"John Wesley."'
   reason: Wesley's signature under his letter to the London Chronicle, which he copies
+- line: 9546
+  kind: run_on_heading
+  decision: entry
+  day: '1761-03-15'
+  starts_with: Sunday, 15. I made a shift t
+  reason: 'A day heading printed inside a paragraph: Sunday 15 March 1761 gets its own note'
 - line: 9613
   kind: footnote
   decision: accept
@@ -261,6 +408,12 @@
   day: '1761-05-11'
   starts_with: Monday, 11.--I took my leave
   reason: An entry heading whose first line CCEL indented one space too far; Monday 11 May 1761 follows Wednesday 6 May
+- line: 9661
+  kind: run_on_heading
+  decision: entry
+  day: '1761-06-17'
+  starts_with: Wednesday, 17. I rode to Sto
+  reason: 'A day heading printed inside a paragraph: Wednesday 17 June 1761 gets its own note'
 - line: 9667
   kind: footnote
   decision: accept
@@ -277,6 +430,12 @@
   decision: accept
   starts_with: Wednesday, 31.--Having been
   reason: A transcriber's mark in the CCEL text with no footnote behind it; the mark is left out and Wesley's words stand as printed
+- line: 10072
+  kind: run_on_heading
+  decision: entry
+  day: '1762-07-11'
+  starts_with: Sunday, 11. I went to the ca
+  reason: 'A day heading printed inside a paragraph: Sunday 11 July 1762 gets its own note'
 - line: 10149
   kind: unmatched_heading
   decision: entry
@@ -293,12 +452,66 @@
   decision: apparatus
   starts_with: Wesley Praises Wales
   reason: Parker's section title, caught because it names Wesley; dropped like his other titles
+- line: 10457
+  kind: run_on_heading
+  decision: entry
+  day: '1764-02-29'
+  starts_with: Wednesday, 29. I heard Judit
+  reason: 'A day heading printed inside a paragraph: Wednesday 29 February 1764 gets its own note'
+- line: 10539
+  kind: run_on_heading
+  decision: entry
+  day: '1764-04-03'
+  starts_with: Tuesday, 3, I preached, abou
+  reason: 'A day heading printed inside a paragraph, in a form the adapter cannot date alone (a comma or one hyphen after the number): Tuesday 3 April 1764, the day after the entry before it, gets its own note'
+- line: 10596
+  kind: run_on_heading
+  decision: entry
+  day: '1764-05-23'
+  starts_with: Wednesday, 23.--I rode over
+  reason: 'A day heading printed inside a paragraph: Wednesday 23 May 1764 gets its own note'
+- line: 10641
+  kind: run_on_heading
+  decision: entry
+  day: '1764-05-31'
+  starts_with: Thursday, 31.--I rode to Dun
+  reason: 'A day heading printed inside a paragraph: Thursday 31 May 1764 gets its own note'
+- line: 10737
+  kind: run_on_heading
+  decision: entry
+  day: '1764-06-15'
+  starts_with: Friday, 15. We set out early
+  reason: 'A day heading printed inside a paragraph: Friday 15 June 1764 gets its own note'
+- line: 11065
+  kind: run_on_heading
+  decision: entry
+  day: '1765-12-21'
+  starts_with: Saturday, 21. Being not yet
+  reason: 'A day heading printed inside a paragraph: Saturday 21 December 1765 gets its own note'
+- line: 11095
+  kind: run_on_heading
+  decision: entry
+  day: '1766-04-09'
+  starts_with: Wednesday, 9. I took much pa
+  reason: 'A day heading printed inside a paragraph: Wednesday 9 April 1766 gets its own note'
 - line: 11206
   kind: rejected_heading
   decision: entry
   day: '1766-09-02'
   starts_with: Tuesday, 7.--Being invited t
   reason: 'Misprinted day: 7 September 1766 was a Sunday and has its own entry; Tuesday the 2nd follows Monday 1 September'
+- line: 11268
+  kind: run_on_heading
+  decision: entry
+  day: '1766-11-04'
+  starts_with: Tuesday, 4. I preached af Br
+  reason: 'A day heading printed inside a paragraph: Tuesday 4 November 1766 gets its own note'
+- line: 11270
+  kind: run_on_heading
+  decision: entry
+  day: '1766-11-05'
+  starts_with: Wednesday, 5. I rode by Shor
+  reason: 'A day heading printed inside a paragraph: Wednesday 5 November 1766 gets its own note'
 - line: 11368
   kind: editorial_voice
   decision: text
@@ -310,18 +523,41 @@
   day: '1767-11-23'
   starts_with: Monday, November 23.--I went
   reason: An entry heading whose first line CCEL indented one space too far; Monday 23 November 1767 by its own words
+- line: 11444
+  kind: run_on_heading
+  decision: entry
+  day: '1767-12-19'
+  starts_with: Saturday, 19. I returned to
+  reason: 'A day heading printed inside a paragraph: Saturday 19 December 1767 gets its own note'
+- line: 11496
+  kind: run_on_heading
+  decision: entry
+  day: '1768-03-15'
+  starts_with: Tuesday, 15. About noon I pr
+  reason: 'A day heading printed inside a paragraph: Tuesday 15 March 1768 gets its own note'
 - line: 11594
   kind: indented
   decision: entry
   day: '1768-04-26'
   starts_with: Tuesday, 26.--I came to Aber
   reason: An entry heading that CCEL indented one space too far; Tuesday 26 April 1768 follows the entries before it
+- line: 11785
+  kind: inferred_date
+  decision: accept
+  starts_with: Monday, 27 (London. [28] )--
+  reason: 'No month printed, and in a 28-day February the weekday also fits the same day of March. The entries on each side keep it in February: Monday 27 February 1769, in London, before he sets out in March'
 - line: 11870
   kind: rejected_heading
   decision: entry
   day: '1769-06-27'
   starts_with: Tuesday, June 37.--[From a l
   reason: 'Misprinted day: ''June 37'' for 27. Tuesday 27 June 1769 precedes Monday 3 July'
+- line: 11889
+  kind: run_on_heading
+  decision: entry
+  day: '1769-08-01'
+  starts_with: Tuesday, August 1, it began;
+  reason: 'A day heading printed inside a paragraph: Tuesday 1 August 1769 gets its own note'
 - line: 12149
   kind: indented
   decision: apparatus
@@ -332,11 +568,58 @@
   decision: accept
   starts_with: Thursday, 2.--Some friends f
   reason: A transcriber's mark in the CCEL text with no footnote behind it; the mark is left out and Wesley's words stand as printed
-- line: 12785
+- line: 12403
   kind: inferred_date
   decision: accept
-  starts_with: Tuesday, 5.--In the evening
-  reason: 'No month printed: Tuesday 5 May 1772, at Arbroath, follows Wednesday 29 April'
+  starts_with: Monday, 25.--I showed a frie
+  reason: 'No month printed, and in a 28-day February the weekday also fits the same day of March. The entries on each side keep it in February: Monday 25 February 1771, in London, before he sets out in March'
+- line: 12460
+  kind: run_on_heading
+  decision: entry
+  day: '1771-10-02'
+  starts_with: Wednesday, 2. I preached at
+  reason: 'A day heading printed inside a paragraph: Wednesday 2 October 1771 gets its own note'
+- line: 12461
+  kind: run_on_heading
+  decision: accept
+  starts_with: Thursday, 3, at Winchester.
+  reason: A day named inside a sentence that takes its verb from the words before it; the sentence stays whole in the note for 1771-10-01
+- line: 12475
+  kind: run_on_heading
+  decision: entry
+  day: '1771-10-05'
+  starts_with: Saturday, 5. I set out at tw
+  reason: 'A day heading printed inside a paragraph: Saturday 5 October 1771 gets its own note'
+- line: 12538
+  kind: run_on_heading
+  decision: entry
+  day: '1771-12-17'
+  starts_with: Tuesday, 17. I went on to Ry
+  reason: 'A day heading printed inside a paragraph: Tuesday 17 December 1771 gets its own note'
+- line: 12560
+  kind: run_on_heading
+  decision: entry
+  day: '1771-12-25'
+  starts_with: Wednesday, 25. I preached ea
+  reason: 'A day heading printed inside a paragraph: Wednesday 25 December 1771 gets its own note'
+- line: 12767
+  kind: run_on_heading
+  decision: entry
+  day: '1772-05-03'
+  starts_with: Sunday, May 3.--l went in th
+  reason: 'A day heading printed inside a paragraph: Sunday 3 May 1772 gets its own note'
+- line: 12767
+  kind: unmatched_heading
+  decision: entry
+  day: '1772-05-01'
+  starts_with: Friday and Saturday.--I rest
+  reason: 'A heading that names two days and prints no number: Friday 1 and Saturday 2 May 1772 at Aberdeen, before Sunday 3 May; filed under the first day'
+- line: 12801
+  kind: run_on_heading
+  decision: entry
+  day: '1772-05-21'
+  starts_with: Thursday, 21. I went to the
+  reason: 'A day heading printed inside a paragraph: Thursday 21 May 1772 gets its own note'
 - line: 12896
   kind: indented
   decision: apparatus
@@ -348,6 +631,34 @@
   day: '1773-03-22'
   starts_with: Monday, 27.--The captain was
   reason: 'Misprinted day: the heading reads 27 for 22. Monday 22 March 1773 is the day before Tuesday 23 March'
+- line: 13075
+  kind: run_on_heading
+  decision: entry
+  day: '1773-04-13'
+  starts_with: Tuesday, 13.--As I went into
+  reason: 'A day heading printed inside a paragraph: Tuesday 13 April 1773 gets its own note'
+- line: 13214
+  kind: run_on_heading
+  decision: entry
+  day: '1773-05-28'
+  starts_with: Friday, 28. I was invited to
+  reason: 'A day heading printed inside a paragraph: Friday 28 May 1773 gets its own note'
+- line: 13296
+  kind: run_on_heading
+  decision: accept
+  starts_with: Tuesday, 17, in the coinage
+  reason: A day named inside a sentence that takes its verb from the words before it; the sentence stays whole in the note for 1773-08-16
+- line: 13307
+  kind: run_on_heading
+  decision: accept
+  starts_with: Sunday, 22, in St. Agnes chu
+  reason: A day named inside a sentence that takes its verb from the words before it; the sentence stays whole in the note for 1773-08-21
+- line: 13335
+  kind: run_on_heading
+  decision: entry
+  day: '1773-10-06'
+  starts_with: Wednesday, 6. Taking chaise
+  reason: 'A day heading printed inside a paragraph: Wednesday 6 October 1773 gets its own note'
 - line: 13393
   kind: editorial_voice
   decision: text
@@ -358,22 +669,35 @@
   decision: text
   starts_with: But why does he incarcerate
   reason: Wesley's own comment on the warrant; he names himself in the third person for effect
-- line: 13571
-  kind: inferred_date
-  decision: accept
-  starts_with: Sunday, 13.--After a day of
-  reason: 'No month printed: Sunday 13 November 1774 follows Monday 31 October'
+- line: 13534
+  kind: run_on_heading
+  decision: entry
+  day: '1774-11-04'
+  starts_with: Friday, November 4. In the a
+  reason: 'A day heading printed inside a paragraph: Friday 4 November 1774 gets its own note'
 - line: 13748
   kind: editorial_voice
   decision: text
   starts_with: '"John Wesley."'
   reason: Wesley's signature under a letter he copies
+- line: 13814
+  kind: run_on_heading
+  decision: entry
+  day: '1776-05-18'
+  starts_with: Saturday, 18. I read over Dr
+  reason: 'A day heading printed inside a paragraph: Saturday 18 May 1776 gets its own note'
 - line: 13993
   kind: rejected_heading
   decision: entry
   day: '1777-05-14'
   starts_with: Wednesday, May 24.--At eleve
   reason: 'Misprinted day: the full Journal (Curnock) has Wednesday 14 May; 24 May 1777 was a Saturday'
+- line: 14077
+  kind: run_on_heading
+  decision: entry
+  day: '1777-06-05'
+  starts_with: Thursday, 5. About noon I ca
+  reason: 'A day heading printed inside a paragraph: Thursday 5 June 1777 gets its own note'
 - line: 14106
   kind: indented
   decision: apparatus
@@ -401,32 +725,201 @@
   decision: accept
   starts_with: Monday, 2.--I went to Chatha
   reason: A transcriber's mark in the CCEL text with no footnote behind it; the mark is left out and Wesley's words stand as printed
-- line: 14800
-  kind: inferred_date
+- line: 14205
+  kind: run_on_heading
+  decision: entry
+  day: '1778-11-03'
+  starts_with: Tuesday, 3. I went by water
+  reason: 'A day heading printed inside a paragraph: Tuesday 3 November 1778 gets its own note'
+- line: 14286
+  kind: run_on_heading
+  decision: entry
+  day: '1779-06-29'
+  starts_with: Tuesday, 29, I spent agreeab
+  reason: 'A day heading printed inside a paragraph, in a form the adapter cannot date alone (a comma or one hyphen after the number): Tuesday 29 June 1779, the day after the entry before it, gets its own note'
+- line: 14317
+  kind: run_on_heading
+  decision: entry
+  day: '1779-08-08'
+  starts_with: Sunday, 8. I was at West Str
+  reason: 'A day heading printed inside a paragraph: Sunday 8 August 1779 gets its own note'
+- line: 14349
+  kind: run_on_heading
+  decision: entry
+  day: '1779-10-07'
+  starts_with: Thursday, 7. I took a view o
+  reason: 'A day heading printed inside a paragraph: Thursday 7 October 1779 gets its own note'
+- line: 14364
+  kind: run_on_heading
+  decision: entry
+  day: '1780-02-04'
+  starts_with: Friday, February 4, being th
+  reason: 'A day heading printed inside a paragraph: Friday 4 February 1780 gets its own note'
+- line: 14489
+  kind: run_on_heading
+  decision: entry
+  day: '1780-10-17'
+  starts_with: Tuesday, 17. I came back to
+  reason: 'A day heading printed inside a paragraph: Tuesday 17 October 1780 gets its own note'
+- line: 14738
+  kind: run_on_heading
+  decision: entry
+  day: '1781-06-11'
+  starts_with: Monday, 11. It being moderat
+  reason: 'A day heading printed inside a paragraph: Monday 11 June 1781 gets its own note'
+- line: 14755
+  kind: run_on_heading
+  decision: entry
+  day: '1781-06-29'
+  starts_with: Friday, 29. I preached at Cr
+  reason: 'A day heading printed inside a paragraph: Friday 29 June 1781 gets its own note'
+- line: 14793
+  kind: unmatched_heading
+  decision: entry
+  day: '1782-06-01'
+  starts_with: Saturday, June I.--I spent a
+  reason: 'Misprinted day: CCEL prints the letter I for 1. Saturday 1 June 1782 follows Friday 31 May and precedes Sunday 2 June'
+- line: 14821
+  kind: run_on_heading
+  decision: entry
+  day: '1782-06-27'
+  starts_with: Thursday, 27, at York. Frida
+  reason: 'A day heading printed inside a paragraph: Thursday 27 June 1782 gets its own note; the line holds a second day heading, which gets its own note too'
+- line: 14848
+  kind: run_on_heading
   decision: accept
-  starts_with: Sunday, 2.--Mr. Collins inte
-  reason: 'No month printed: Sunday 2 June 1782 follows Friday 31 May'
+  starts_with: Thursday, 18, to Northhampto
+  reason: A day named inside a sentence that takes its verb from the words before it; the sentence stays whole in the note for 1782-07-17
+- line: 14858
+  kind: run_on_heading
+  decision: entry
+  day: '1782-07-24'
+  starts_with: Wednesday, 24. My brother an
+  reason: 'A day heading printed inside a paragraph: Wednesday 24 July 1782 gets its own note'
+- line: 14906
+  kind: run_on_heading
+  decision: entry
+  day: '1783-01-05'
+  starts_with: Sunday, 5. We met to renew o
+  reason: 'A day heading printed inside a paragraph: Sunday 5 January 1783 gets its own note'
+- line: 14923
+  kind: run_on_heading
+  decision: entry
+  day: '1783-06-02'
+  starts_with: Monday 2, and the following
+  reason: 'A day heading printed inside a paragraph: Monday 2 June 1783 gets its own note'
+- line: 14925
+  kind: run_on_heading
+  decision: entry
+  day: '1783-06-11'
+  starts_with: Wednesday, 11. I took coach
+  reason: 'A day heading printed inside a paragraph: Wednesday 11 June 1783 gets its own note'
+- line: 15291
+  kind: run_on_heading
+  decision: entry
+  day: '1784-05-19'
+  starts_with: Wednesday, 19. I crossed ove
+  reason: 'A day heading printed inside a paragraph: Wednesday 19 May 1784 gets its own note'
+- line: 15333
+  kind: run_on_heading
+  decision: entry
+  day: '1784-06-29'
+  starts_with: Tuesday, 29. I preached in t
+  reason: 'A day heading printed inside a paragraph: Tuesday 29 June 1784 gets its own note'
+- line: 15337
+  kind: run_on_heading
+  decision: entry
+  day: '1784-06-30'
+  starts_with: Wednesday, 30- In the evenin
+  reason: 'A day heading printed inside a paragraph, in a form the adapter cannot date alone (a comma or one hyphen after the number): Wednesday 30 June 1784, the day after the entry before it, gets its own note'
+- line: 15354
+  kind: run_on_heading
+  decision: entry
+  day: '1784-09-02'
+  starts_with: Thursday, 2. I added to them
+  reason: 'A day heading printed inside a paragraph: Thursday 2 September 1784 gets its own note'
 - line: 15369
   kind: rejected_heading
   decision: entry
   day: '1784-11-20'
   starts_with: Saturday, November 21 (Londo
   reason: 'Misprinted day: 21 November 1784 was a Sunday; the printed Saturday was the 20th'
+- line: 15424
+  kind: run_on_heading
+  decision: entry
+  day: '1785-01-17'
+  starts_with: Monday, 17. I set out for po
+  reason: 'A day heading printed inside a paragraph: Monday 17 January 1785 gets its own note'
+- line: 15426
+  kind: run_on_heading
+  decision: entry
+  day: '1785-01-18'
+  starts_with: Tuesday, 18. I went on to Mi
+  reason: 'A day heading printed inside a paragraph: Tuesday 18 January 1785 gets its own note'
+- line: 15434
+  kind: run_on_heading
+  decision: entry
+  day: '1785-01-19'
+  starts_with: Wednesday, 19. I returned to
+  reason: 'A day heading printed inside a paragraph: Wednesday 19 January 1785 gets its own note'
+- line: 15470
+  kind: run_on_heading
+  decision: entry
+  day: '1785-08-10'
+  starts_with: Wednesday, 10. We took a wal
+  reason: 'A day heading printed inside a paragraph: Wednesday 10 August 1785 gets its own note'
 - line: 15505
   kind: editorial_voice
   decision: editor
   starts_with: The remainder of this journa
   reason: Parker's note that the rest was not published in Wesley's lifetime
+- line: 15520
+  kind: run_on_heading
+  decision: entry
+  day: '1786-10-03'
+  starts_with: Tuesday, 3. We then ran down
+  reason: 'A day heading printed inside a paragraph: Tuesday 3 October 1786 gets its own note'
+- line: 15558
+  kind: run_on_heading
+  decision: entry
+  day: '1787-01-02'
+  starts_with: Tuesday, 2. I went over to D
+  reason: 'A day heading printed inside a paragraph: Tuesday 2 January 1787 gets its own note'
 - line: 15801
   kind: inferred_date
   decision: accept
   starts_with: Saturday, March 1.--(Being L
   reason: Saturday 1 March 1788, a leap year by his own words
-- line: 16037
-  kind: inferred_date
-  decision: accept
-  starts_with: Monday, 5.--At the earnest d
-  reason: 'No month printed: Monday 5 January 1789 follows 15 December 1788'
+- line: 16048
+  kind: run_on_heading
+  decision: entry
+  day: '1789-01-15'
+  starts_with: Thursday, 15. I retired to C
+  reason: 'A day heading printed inside a paragraph: Thursday 15 January 1789 gets its own note'
+- line: 16129
+  kind: run_on_heading
+  decision: entry
+  day: '1789-08-20'
+  starts_with: Thursday, 20. I went on to S
+  reason: 'A day heading printed inside a paragraph: Thursday 20 August 1789 gets its own note'
+- line: 16131
+  kind: run_on_heading
+  decision: entry
+  day: '1789-08-21'
+  starts_with: Friday, 21. About eleven I p
+  reason: 'A day heading printed inside a paragraph: Friday 21 August 1789 gets its own note'
+- line: 16133
+  kind: run_on_heading
+  decision: entry
+  day: '1789-08-22'
+  starts_with: Saturday, 22. I crossed over
+  reason: 'A day heading printed inside a paragraph: Saturday 22 August 1789 gets its own note'
+- line: 16157
+  kind: run_on_heading
+  decision: entry
+  day: '1789-12-27'
+  starts_with: Sunday, 27. I preached in St
+  reason: 'A day heading printed inside a paragraph: Sunday 27 December 1789 gets its own note'
 - line: 16169
   kind: editorial_voice
   decision: text

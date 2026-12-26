@@ -2,6 +2,8 @@
 
 Source SHA-256: `1d8c7943d9159e4e40d98e5fc454c4d771951956863048bfdda9e92fb71f58a1`
 
+Decisions SHA-256: `ee08d476fcb7857b2a872cf56a4f3deb9314970e4abe8f5a599bcc50f080e4cb`
+
 **Unexplained findings: 0** of 48
 
 | Count | Value |
