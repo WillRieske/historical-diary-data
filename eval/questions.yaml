@@ -1,0 +1,212 @@
+# The P2 benchmark's question set (notes-manager portfolio plan P2, Task 18).
+# Forty questions about Samuel Pepys's diary, from development years only.
+# Each answer was checked against the day notes it names; the quoted lines are in
+# questions-review.md beside this file.
+#
+# held_out_years: no tuning run asks a question about these years. Pepys's are 1663 and
+# 1668; the other ten are John Wesley's. Chosen by Will, 2026-12-29.
+held_out_years: [1663, 1668, 1743, 1748, 1753, 1758, 1763, 1768, 1773, 1778, 1783, 1788]
+source: pepys
+questions:
+  - id: fire-burial
+    type: single_fact
+    question: "During the Great Fire, what did Pepys bury in a pit in the garden, and with whom?"
+    answer: "His wine and his Parmesan cheese (with some other things), in a pit he dug with Sir W. Pen, who put his own wine in it too."
+    supporting: ["1666-09-04"]
+  - id: coronation-wait
+    type: single_fact
+    question: "On the day of Charles II's coronation, how long did Pepys sit in Westminster Abbey before the King came in?"
+    answer: "From past 4 until 11, on a great scaffold across the north end of the Abbey."
+    supporting: ["1661-04-23"]
+  - id: naseby-renamed
+    type: single_fact
+    question: "What new name did the King and the Duke give the ship Naseby in May 1660?"
+    answer: "The Charles."
+    supporting: ["1660-05-23"]
+  - id: harrison-execution
+    type: single_fact
+    question: "Whom did Pepys go to Charing Cross to see hanged, drawn and quartered in October 1660, and how did Pepys say the man looked?"
+    answer: "Major-General Harrison, who looked as cheerful as any man could do in that condition."
+    supporting: ["1660-10-13"]
+  - id: midsummer-opinion
+    type: single_fact
+    question: "What did Pepys think of \"A Midsummer Night's Dream\" when he saw it?"
+    answer: "That it was the most insipid, ridiculous play he ever saw in his life; he had never seen it before and never would again. His only pleasure was some good dancing and some handsome women."
+    supporting: ["1662-09-29"]
+  - id: periwig-plague-fear
+    type: single_fact
+    question: "During the plague, why did Pepys think nobody would dare to buy hair for periwigs?"
+    answer: "For fear of infection: the hair might have been cut off the heads of people dead of the plague."
+    supporting: ["1665-09-03"]
+  - id: medway-gold
+    type: single_fact
+    question: "When the Dutch came up the river in June 1667, what did Pepys send into the country with his father and his wife?"
+    answer: "About 1,300 pounds in gold, in their night-bag; they went by coach at two hours' warning."
+    supporting: ["1667-06-13"]
+  - id: diary-end-reason
+    type: single_fact
+    question: "Why did Pepys stop keeping his diary?"
+    answer: "His eyes: writing was undoing them almost every time he took a pen in his hand, and he feared going blind. He resolved to have the journal kept by his people in long-hand from then on."
+    supporting: ["1669-05-31"]
+  - id: fire-woken
+    type: single_fact
+    question: "Who woke Pepys with news of the Great Fire, and at about what hour?"
+    answer: "Jane, one of his maids, at about three in the morning."
+    supporting: ["1666-09-02"]
+  - id: plague-houses-tobacco
+    type: single_fact
+    question: "What did Pepys buy after he first saw houses in Drury Lane marked with a red cross?"
+    answer: "Some roll-tobacco, to smell and to chew, which took away his apprehension."
+    supporting: ["1665-06-07"]
+  - id: nelly-may-day
+    type: single_fact
+    question: "Where did Pepys see Nell Gwyn on May Day 1667, and how was she dressed?"
+    answer: "Standing at the door of her lodgings in Drury Lane, in her smock sleeves and bodice."
+    supporting: ["1667-05-01"]
+  - id: may-day-coach
+    type: single_fact
+    question: "How were the horses of Pepys's coach dressed for his May Day ride in 1669?"
+    answer: "Their manes and tails were tied with red ribbons."
+    supporting: ["1669-05-01"]
+  - id: first-tea
+    type: time_based
+    question: "On what date did Pepys first drink tea?"
+    answer: "25 September 1660."
+    supporting: ["1660-09-25"]
+  - id: first-women-on-stage
+    type: time_based
+    question: "On what date did Pepys first see women act on the stage, and at which play?"
+    answer: "3 January 1661, at \"Beggars' Bush\"."
+    supporting: ["1661-01-03"]
+  - id: king-lands-dover
+    type: time_based
+    question: "On what date did Pepys go ashore at Dover as Charles II landed there?"
+    answer: "25 May 1660."
+    supporting: ["1660-05-25"]
+  - id: uncle-robert-death
+    type: time_based
+    question: "On what date did Pepys learn that his uncle Robert had died, and when had the uncle died?"
+    answer: "He learned it on 6 July 1661; his uncle had died the day before, 5 July."
+    supporting: ["1661-07-06"]
+  - id: mother-death-news
+    type: time_based
+    question: "On what date did Pepys receive the news of his mother's death, and when had she died?"
+    answer: "He received it on 27 March 1667; she had died on the Monday before (25 March), about five or six o'clock in the afternoon."
+    supporting: ["1667-03-25", "1667-03-27"]
+  - id: royal-charles-news
+    type: time_based
+    question: "On what date did Pepys record the news that the Dutch had broken the chain and burned English ships, the Royal Charles among them?"
+    answer: "12 June 1667."
+    supporting: ["1667-06-12"]
+  - id: romeo-juliet-date
+    type: time_based
+    question: "On what date did Pepys see \"Romeo and Juliet\"?"
+    answer: "1 March 1662."
+    supporting: ["1662-03-01"]
+  - id: fire-to-burial-days
+    type: time_based
+    question: "How many days after he was first woken with news of the Great Fire did Pepys bury his wine and cheese?"
+    answer: "Two days: he was woken early on 2 September 1666 and buried them on the evening of 4 September."
+    supporting: ["1666-09-02", "1666-09-04"]
+  - id: hamlet-1661
+    type: aggregation
+    question: "On which dates in 1661 did Pepys see \"Hamlet\"?"
+    answer: "Three: 24 August, 27 November and 5 December 1661."
+    supporting: ["1661-08-24", "1661-11-27", "1661-12-05"]
+  - id: tempest-1667
+    type: aggregation
+    question: "On which dates in 1667 did Pepys see \"The Tempest\"?"
+    answer: "Three: 7 November, 13 November and 12 December 1667."
+    supporting: ["1667-11-07", "1667-11-13", "1667-12-12"]
+  - id: comet-december-1664
+    type: aggregation
+    question: "On which days in December 1664 does Pepys mention the comet?"
+    answer: "Six: 15, 17, 21, 23, 24 and 27 December 1664."
+    supporting: ["1664-12-15", "1664-12-17", "1664-12-21", "1664-12-23", "1664-12-24", "1664-12-27"]
+  - id: beauty-retire-1666
+    type: aggregation
+    question: "On which dates in 1666 does Pepys mention his song \"Beauty retire\"?"
+    answer: "Five: 3 January, 23 February, 22 August, 9 November and 5 December 1666."
+    supporting: ["1666-01-03", "1666-02-23", "1666-08-22", "1666-11-09", "1666-12-05"]
+  - id: year-end-worth
+    type: aggregation
+    question: "What did Pepys reckon himself worth at the close of each of the years 1664, 1665 and 1666?"
+    answer: "1,349 pounds at the end of 1664; 4,400 pounds at the end of 1665; above 6,200 pounds at the end of 1666."
+    supporting: ["1664-12-31", "1665-12-31", "1666-12-31"]
+  - id: macbeth-opinion
+    type: change_over_time
+    question: "How did Pepys's opinion of the play \"Macbeth\" change between 1664 and 1667?"
+    answer: "It rose. In November 1664 he called it a pretty good play, though admirably acted. By December 1666 it was a most excellent play for variety, in January 1667 a most excellent play in all respects, and in April 1667 one of the best plays for a stage that he ever saw."
+    supporting: ["1664-11-05", "1666-12-28", "1667-01-07", "1667-04-19"]
+  - id: nell-comic-serious
+    type: change_over_time
+    question: "How did Pepys's judgement of Nell Gwyn's acting differ between her comic part in \"The Maiden Queen\" in March 1667 and her serious part in \"The Indian Emperor\" in August 1667?"
+    answer: "In March he thought her comic part, Florimell, so well done that he never hoped to see the like again by man or woman. In August he was most infinitely displeased to see her act the Emperor's daughter, a great and serious part, which he said she did most basely."
+    supporting: ["1667-03-02", "1667-08-22"]
+  - id: plague-weekly-1665
+    type: change_over_time
+    question: "How did the weekly number of plague deaths that Pepys records change between 20 July and 20 September 1665?"
+    answer: "It rose throughout: 1,089 in the week he notes on 20 July, 2,020 on 3 August, 6,102 on 31 August and 7,165 on 20 September, which was in the biggest Bill yet."
+    supporting: ["1665-07-20", "1665-08-03", "1665-08-31", "1665-09-20"]
+  - id: worth-1660
+    type: change_over_time
+    question: "How did what Pepys reckoned himself worth change over the course of 1660?"
+    answer: "It grew from about 40 pounds in late January, to near 100 pounds in early June, to 240 pounds in December, and to 300 pounds at the year's end."
+    supporting: ["1660-01-29", "1660-06-03", "1660-12-10", "1661-01-01"]
+  - id: stone-feast-count
+    type: change_over_time
+    question: "How did Pepys's count of the years since he was cut for the stone change between his 26 March entries of 1664 and 1669?"
+    answer: "He counted exactly at first: six years in 1664, seven in 1665 and nine in 1667. By 1669 he no longer remembered how many years it was, and thought it about ten or eleven."
+    supporting: ["1664-03-26", "1665-03-26", "1667-03-26", "1669-03-26"]
+  - id: att-tea-east-india
+    type: attribution
+    question: "Is it Pepys or his editor Wheatley who says that the East India Company presented 2 lbs. of tea to Charles II in 1660?"
+    answer: "Wheatley, in his note on the entry for 25 September 1660. Pepys says only that he sent for a cup of tea, a China drink he had never drunk before."
+    source: wheatley
+    supporting: ["1660-09-25"]
+  - id: att-first-actress
+    type: attribution
+    question: "Is it Pepys or his editor Wheatley who says that the first English professional actress was Mrs. Coleman?"
+    answer: "Wheatley, in his note on the entry for 3 January 1661. Pepys says only that it was the first time he ever saw women come upon the stage."
+    source: wheatley
+    supporting: ["1661-01-03"]
+  - id: att-king-dog
+    type: attribution
+    question: "Is it Pepys or his editor Wheatley who remarks, on the day Charles II landed at Dover, that a King and all that belong to him are but just as others are?"
+    answer: "Pepys, in his entry for 25 May 1660, after a dog the King loved fouled the boat. Wheatley's note on that day is about the King's dogs being stolen."
+    supporting: ["1660-05-25"]
+  - id: att-virginals-boats
+    type: attribution
+    question: "Is it Pepys or his editor Wheatley who observes that, during the Great Fire, hardly one boat in three carrying the goods of a house was without a pair of virginals?"
+    answer: "Pepys, in his entry for 2 September 1666. Wheatley's note on that day only explains what a virginal was."
+    supporting: ["1666-09-02"]
+  - id: una-baker-name
+    type: unanswerable
+    question: "What name does Pepys give for the baker in Pudding Lane in whose house the Great Fire began?"
+    answer: "None. The diary does not name him: Pepys says only that the fire began in the King's baker's house in Pudding Lane."
+    about_years: [1666]
+  - id: una-bunyan
+    type: unanswerable
+    question: "What does Pepys say in his diary about the arrest and imprisonment of John Bunyan in 1660?"
+    answer: "Nothing. The diary does not mention Bunyan."
+    about_years: [1660]
+  - id: una-eyam
+    type: unanswerable
+    question: "What does Pepys record about the plague in the Derbyshire village of Eyam?"
+    answer: "Nothing. The diary does not mention Eyam."
+    about_years: [1665, 1666]
+  - id: una-paradise-lost
+    type: unanswerable
+    question: "What did Pepys think of Milton's \"Paradise Lost\" when it was published in 1667?"
+    answer: "The diary does not say. Pepys never mentions the poem or its author."
+    about_years: [1667]
+  - id: una-stuyvesant
+    type: unanswerable
+    question: "Whom does Pepys name as the Dutch governor who surrendered New Amsterdam to the English in 1664?"
+    answer: "No one. The diary does not name him: Pepys reports only a rumour that the Dutch have been beaten out of the New Netherlands."
+    about_years: [1664]
+  - id: una-wife-death
+    type: unanswerable
+    question: "What does Pepys write in his diary about the death of his wife Elizabeth in November 1669?"
+    answer: "Nothing. The diary ends on 31 May 1669, months before she died, so it has no entry about her death."
+    about_years: [1669]
