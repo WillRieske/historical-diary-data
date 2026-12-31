@@ -6,7 +6,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
 
 - Read each entry and tick its box when the question, the answer and the dates are right.
 - To correct a question, an answer or a date, edit `eval/questions.yaml`. This sheet is not read by any program.
-- When every entry is checked, add the top-level line `verified: "Will, <date>"` to `eval/questions.yaml`.
+- The file's `verified` line says a second model reader checked all 40 entries on 2026-12-31 and that the owner did not check them by hand. If the owner checks every entry, replace it with `verified: "Will, <date>"`.
 
 ## What to know before reading
 
@@ -196,13 +196,15 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
 - [ ] checked
 - **Type:** `time_based`
 - **Question:** On what date did Pepys receive the news of his mother's death, and when had she died?
-- **Reference answer:** He received it on 27 March 1667; she had died on the Monday before (25 March), about five or six o'clock in the afternoon.
+- **Reference answer:** He received it on 27 March 1667; she had died on the Monday before, about five or six o'clock in the afternoon. That Monday was 25 March, because the entry for 24 March is headed Lord's day.
 - **Supporting entries:**
+  - **1667-03-24** (`notes/pepys/1667/03/24.md`)
+    > 24th (Lord’s day).
   - **1667-03-25** (`notes/pepys/1667/03/25.md`)
     > Thence home, and there I find letters from my brother, which tell me that yesterday when he wrote my mother did rattle in the throat so as they did expect every moment her death
   - **1667-03-27** (`notes/pepys/1667/03/27.md`)
     > So I home, and there up to my wife in our chamber, and there received from my brother the newes of my mother’s dying on Monday, about five or six o’clock in the afternoon
-- **Note:** The entry says "on Monday"; 25 March is my reckoning (27 March 1667 was a Wednesday, counting from Sunday 2 September 1666). The 25 March entry is listed because it shows she was dying two days before.
+- **Note:** The 27 March entry says only "on Monday". The heading of the 24 March entry fixes that Monday as the 25th, so the 24th is a supporting entry. The 25 March entry is listed because it shows she was dying that day.
 
 ### `q18`
 
@@ -229,7 +231,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
 - [ ] checked
 - **Type:** `time_based`
 - **Question:** How many days after he was first woken with news of the Great Fire did Pepys bury his wine and cheese?
-- **Reference answer:** Two days: he was woken early on 2 September 1666 and buried them on the evening of 4 September.
+- **Reference answer:** Two days later by date: he was woken about three in the morning on 2 September 1666 and buried them on the evening of 4 September.
 - **Supporting entries:**
   - **1666-09-02** (`notes/pepys/1666/09/02.md`)
     > Jane called us up about three in the morning, to tell us of a great fire they saw in the City.
@@ -329,7 +331,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
 
 - [ ] checked
 - **Type:** `change_over_time`
-- **Question:** How did Pepys's opinion of the play "Macbeth" change between 1664 and 1667?
+- **Question:** How did Pepys's opinion of the play "Macbeth" change between November 1664 and April 1667?
 - **Reference answer:** It rose. In November 1664 he called it a pretty good play, though admirably acted. By December 1666 it was a most excellent play for variety, in January 1667 a most excellent play in all respects, and in April 1667 one of the best plays for a stage that he ever saw.
 - **Supporting entries:**
   - **1664-11-05** (`notes/pepys/1664/11/05.md`)
@@ -340,26 +342,27 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
     > and saw “Macbeth,” which, though I saw it lately, yet appears a most excellent play in all respects, but especially in divertisement, though it be a deep tragedy;
   - **1667-04-19** (`notes/pepys/1667/04/19.md`)
     > Here we saw “Macbeth,” which, though I have seen it often, yet is it one of the best plays for a stage, and variety of dancing and musique, that ever I saw.
-- **Note:** He saw it twice more in 1667 (16 October and 6 November), when a poor actor stood in for Betterton; the answer does not need those days.
+- **Note:** The question stops at April 1667 on purpose. He saw the play twice more that year, with Young in Betterton's place: on 16 October it wrought a prejudice in him against the whole play, and on 6 November he still liked it mightily, though short of the content he used to have. Those two days cut against a plain rise, so they are outside the question.
 
 ### `q27`
 
 - [ ] checked
 - **Type:** `change_over_time`
-- **Question:** How did Pepys's judgement of Nell Gwyn's acting differ between her comic part in "The Maiden Queen" in March 1667 and her serious part in "The Indian Emperor" in August 1667?
-- **Reference answer:** In March he thought her comic part, Florimell, so well done that he never hoped to see the like again by man or woman. In August he was most infinitely displeased to see her act the Emperor's daughter, a great and serious part, which he said she did most basely.
+- **Question:** How did Pepys's judgement of Nell Gwyn's acting differ between her comic part in "The Maiden Queen" on 2 March 1667 and her serious part in "The Indian Emperor" in August 1667?
+- **Reference answer:** On 2 March he thought her comic part, Florimell, so well done that he never hoped to see the like again by man or woman. In August he was most infinitely displeased to see her act the Emperor's daughter, a great and serious part, which he said she did most basely.
 - **Supporting entries:**
   - **1667-03-02** (`notes/pepys/1667/03/02.md`)
     > there is a comical part done by Nell, which is Florimell, that I never can hope ever to see the like done again, by man or woman.
   - **1667-08-22** (`notes/pepys/1667/08/22.md`)
     > where I find Nell come again, which I am glad of; but was most infinitely displeased with her being put to act the Emperour’s daughter; which is a great and serious part, which she do most basely.
+- **Note:** He saw the play again on 25 March 1667 and praised her merry part in like terms; the question names 2 March so that one entry answers it.
 
 ### `q28`
 
 - [ ] checked
 - **Type:** `change_over_time`
-- **Question:** How did the weekly number of plague deaths that Pepys records change between 20 July and 20 September 1665?
-- **Reference answer:** It rose throughout: 1,089 in the week he notes on 20 July, 2,020 on 3 August, 6,102 on 31 August and 7,165 on 20 September, which was in the biggest Bill yet.
+- **Question:** What weekly numbers of plague deaths does Pepys record on 20 July, 3 August, 31 August and 20 September 1665, and how do they compare?
+- **Reference answer:** Each is higher than the one before: 1,089 on 20 July, 2,020 on 3 August, 6,102 on 31 August and 7,165 on 20 September, which was in the biggest Bill yet.
 - **Supporting entries:**
   - **1665-07-20** (`notes/pepys/1665/07/20.md`)
     > So walked to Redriffe, where I hear the sickness is, and indeed is scattered almost every where, there dying 1089 of the plague this week.
@@ -369,13 +372,14 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
     > In the City died this week 7,496 and of them 6,102 of the plague.
   - **1665-09-20** (`notes/pepys/1665/09/20.md`)
     > the Duke showed us the number of the plague this week, brought in the last night from the Lord Mayor; that it is encreased about 600 more than the last, which is quite contrary to all our hopes and expectations, from the coldness of the late season. For the whole general number is 8,297, and of them the plague 7,165; which is more in the whole by above 50, than the biggest Bill yet;
+- **Note:** The question is about the figures on these four dates only. The weekly number did not rise every week between them: on 14 September 1665 he records a decrease of 500 and more, the first since the sickness began.
 
 ### `q29`
 
 - [ ] checked
 - **Type:** `change_over_time`
 - **Question:** How did what Pepys reckoned himself worth change over the course of 1660?
-- **Reference answer:** It grew from about 40 pounds in late January, to near 100 pounds in early June, to 240 pounds in December, and to 300 pounds at the year's end.
+- **Reference answer:** It rose over the year: about 40 pounds in late January, near 100 pounds in early June, 240 pounds in December, and 300 pounds at the year's end.
 - **Supporting entries:**
   - **1660-01-29** (`notes/pepys/1660/01/29.md`)
     > spent the afternoon in casting up my accounts, and do find myself to be worth L40 and more
@@ -385,7 +389,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
     > did go to cast up how my cash stands, and I do find as near as I can that I am worth in money clear L240, for which God be praised.
   - **1661-01-01** (`notes/pepys/1661/01/01.md`)
     > I take myself now to be worth L300 clear in money, and all my goods and all manner of debts paid, which are none at all.
-- **Note:** The year-end figure is in the summary that opens the 1 January 1661 note, so that day is a supporting entry.
+- **Note:** The year-end figure is in the summary that opens the 1 January 1661 note, so that day is a supporting entry. The rise was not steady: on 29 November 1660 he writes "So that now I am worth L200 again", after great disbursements. The answer does not describe that dip, so the day is not a supporting entry.
 
 ### `q30`
 
@@ -410,7 +414,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
 - [ ] checked
 - **Type:** `attribution`, `source: wheatley`
 - **Question:** Is it Pepys or his editor Wheatley who says that the East India Company presented 2 lbs. of tea to Charles II in 1660?
-- **Reference answer:** Wheatley, in his note on the entry for 25 September 1660. Pepys says only that he sent for a cup of tea, a China drink he had never drunk before.
+- **Reference answer:** Wheatley, in his note on the entry for 25 September 1660, which cites Boyne's Trade Tokens and Birdwood. Pepys says only that he sent for a cup of tea, a China drink he had never drunk before.
 - **Supporting entries:**
   - **1660-09-25** (`notes/wheatley/1660/09/25.md`)
     > The English “East India Company” purchased and presented 2 lbs. of tea to Charles II. in 1660, and 23 lbs. in 1666.
@@ -432,22 +436,22 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
 - [ ] checked
 - **Type:** `attribution`
 - **Question:** Is it Pepys or his editor Wheatley who remarks, on the day Charles II landed at Dover, that a King and all that belong to him are but just as others are?
-- **Reference answer:** Pepys, in his entry for 25 May 1660, after a dog the King loved fouled the boat. Wheatley's note on that day is about the King's dogs being stolen.
+- **Reference answer:** Pepys, in his entry for 25 May 1660, after a dog the King loved fouled the boat. The first editor's note on that day, Wheatley's, is about the King's dogs being stolen from him; the second is about Sir William Batten.
 - **Supporting entries:**
   - **1660-05-25** (`notes/pepys/1660/05/25.md`)
     > with a dog that the King loved, (which [dirted] the boat, which made us laugh, and me think that a King and all that belong to him are but just as others are)
-- **Note:** For contrast, Wheatley's note that day begins: "Charles II.’s love of dogs is well known, but it is not so well known that his dogs were continually being stolen from him."
+- **Note:** For contrast, Note 1 that day (annotator wheatley) begins: "Charles II.’s love of dogs is well known, but it is not so well known that his dogs were continually being stolen from him."
 
 ### `q34`
 
 - [ ] checked
 - **Type:** `attribution`
 - **Question:** Is it Pepys or his editor Wheatley who observes that, during the Great Fire, hardly one boat in three carrying the goods of a house was without a pair of virginals?
-- **Reference answer:** Pepys, in his entry for 2 September 1666. Wheatley's note on that day only explains what a virginal was.
+- **Reference answer:** Pepys, in his entry for 2 September 1666. Of Wheatley's three notes on that day, only the third is about virginals, and it only explains what a virginal was.
 - **Supporting entries:**
   - **1666-09-02** (`notes/pepys/1666/09/02.md`)
     > River full of lighters and boats taking in goods, and good goods swimming in the water, and only I observed that hardly one lighter or boat in three that had the goods of a house in, but there was a pair of Virginalls in it.
-- **Note:** For contrast, Wheatley's note that day: "The virginal differed from the spinet in being square instead of triangular in form. The word pair was used in the obsolete sense of a set, as we read also of a pair of organs."
+- **Note:** For contrast, Wheatley's Note 3 that day: "The virginal differed from the spinet in being square instead of triangular in form. The word pair was used in the obsolete sense of a set, as we read also of a pair of organs."
 
 ## Unanswerable (6)
 

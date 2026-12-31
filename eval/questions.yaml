@@ -2,11 +2,13 @@
 # Forty questions about Samuel Pepys's diary, from development years only.
 # Each answer was checked against the day notes it names; the quoted lines are in
 # questions-review.md beside this file.
+# Verified by a second model reader on 2026-12-31; not checked by hand by the owner.
 #
 # held_out_years: no tuning run asks a question about these years. Pepys's are 1663 and
 # 1668; the other ten are John Wesley's. Chosen by Will, 2026-12-29.
 held_out_years: [1663, 1668, 1743, 1748, 1753, 1758, 1763, 1768, 1773, 1778, 1783, 1788]
 source: pepys
+verified: "second model reader, 2026-12-31; not checked by hand by the owner"
 questions:
   - id: q01
     type: single_fact
@@ -91,8 +93,8 @@ questions:
   - id: q17
     type: time_based
     question: "On what date did Pepys receive the news of his mother's death, and when had she died?"
-    answer: "He received it on 27 March 1667; she had died on the Monday before (25 March), about five or six o'clock in the afternoon."
-    supporting: ["1667-03-25", "1667-03-27"]
+    answer: "He received it on 27 March 1667; she had died on the Monday before, about five or six o'clock in the afternoon. That Monday was 25 March, because the entry for 24 March is headed Lord's day."
+    supporting: ["1667-03-24", "1667-03-25", "1667-03-27"]
   - id: q18
     type: time_based
     question: "On what date did Pepys record the news that the Dutch had broken the chain and burned English ships, the Royal Charles among them?"
@@ -106,7 +108,7 @@ questions:
   - id: q20
     type: time_based
     question: "How many days after he was first woken with news of the Great Fire did Pepys bury his wine and cheese?"
-    answer: "Two days: he was woken early on 2 September 1666 and buried them on the evening of 4 September."
+    answer: "Two days later by date: he was woken about three in the morning on 2 September 1666 and buried them on the evening of 4 September."
     supporting: ["1666-09-02", "1666-09-04"]
   - id: q21
     type: aggregation
@@ -135,23 +137,23 @@ questions:
     supporting: ["1664-12-31", "1665-12-31", "1666-12-31"]
   - id: q26
     type: change_over_time
-    question: "How did Pepys's opinion of the play \"Macbeth\" change between 1664 and 1667?"
+    question: "How did Pepys's opinion of the play \"Macbeth\" change between November 1664 and April 1667?"
     answer: "It rose. In November 1664 he called it a pretty good play, though admirably acted. By December 1666 it was a most excellent play for variety, in January 1667 a most excellent play in all respects, and in April 1667 one of the best plays for a stage that he ever saw."
     supporting: ["1664-11-05", "1666-12-28", "1667-01-07", "1667-04-19"]
   - id: q27
     type: change_over_time
-    question: "How did Pepys's judgement of Nell Gwyn's acting differ between her comic part in \"The Maiden Queen\" in March 1667 and her serious part in \"The Indian Emperor\" in August 1667?"
-    answer: "In March he thought her comic part, Florimell, so well done that he never hoped to see the like again by man or woman. In August he was most infinitely displeased to see her act the Emperor's daughter, a great and serious part, which he said she did most basely."
+    question: "How did Pepys's judgement of Nell Gwyn's acting differ between her comic part in \"The Maiden Queen\" on 2 March 1667 and her serious part in \"The Indian Emperor\" in August 1667?"
+    answer: "On 2 March he thought her comic part, Florimell, so well done that he never hoped to see the like again by man or woman. In August he was most infinitely displeased to see her act the Emperor's daughter, a great and serious part, which he said she did most basely."
     supporting: ["1667-03-02", "1667-08-22"]
   - id: q28
     type: change_over_time
-    question: "How did the weekly number of plague deaths that Pepys records change between 20 July and 20 September 1665?"
-    answer: "It rose throughout: 1,089 in the week he notes on 20 July, 2,020 on 3 August, 6,102 on 31 August and 7,165 on 20 September, which was in the biggest Bill yet."
+    question: "What weekly numbers of plague deaths does Pepys record on 20 July, 3 August, 31 August and 20 September 1665, and how do they compare?"
+    answer: "Each is higher than the one before: 1,089 on 20 July, 2,020 on 3 August, 6,102 on 31 August and 7,165 on 20 September, which was in the biggest Bill yet."
     supporting: ["1665-07-20", "1665-08-03", "1665-08-31", "1665-09-20"]
   - id: q29
     type: change_over_time
     question: "How did what Pepys reckoned himself worth change over the course of 1660?"
-    answer: "It grew from about 40 pounds in late January, to near 100 pounds in early June, to 240 pounds in December, and to 300 pounds at the year's end."
+    answer: "It rose over the year: about 40 pounds in late January, near 100 pounds in early June, 240 pounds in December, and 300 pounds at the year's end."
     supporting: ["1660-01-29", "1660-06-03", "1660-12-10", "1661-01-01"]
   - id: q30
     type: change_over_time
@@ -161,7 +163,7 @@ questions:
   - id: q31
     type: attribution
     question: "Is it Pepys or his editor Wheatley who says that the East India Company presented 2 lbs. of tea to Charles II in 1660?"
-    answer: "Wheatley, in his note on the entry for 25 September 1660. Pepys says only that he sent for a cup of tea, a China drink he had never drunk before."
+    answer: "Wheatley, in his note on the entry for 25 September 1660, which cites Boyne's Trade Tokens and Birdwood. Pepys says only that he sent for a cup of tea, a China drink he had never drunk before."
     source: wheatley
     supporting: ["1660-09-25"]
   - id: q32
@@ -173,12 +175,12 @@ questions:
   - id: q33
     type: attribution
     question: "Is it Pepys or his editor Wheatley who remarks, on the day Charles II landed at Dover, that a King and all that belong to him are but just as others are?"
-    answer: "Pepys, in his entry for 25 May 1660, after a dog the King loved fouled the boat. Wheatley's note on that day is about the King's dogs being stolen."
+    answer: "Pepys, in his entry for 25 May 1660, after a dog the King loved fouled the boat. The first editor's note on that day, Wheatley's, is about the King's dogs being stolen from him; the second is about Sir William Batten."
     supporting: ["1660-05-25"]
   - id: q34
     type: attribution
     question: "Is it Pepys or his editor Wheatley who observes that, during the Great Fire, hardly one boat in three carrying the goods of a house was without a pair of virginals?"
-    answer: "Pepys, in his entry for 2 September 1666. Wheatley's note on that day only explains what a virginal was."
+    answer: "Pepys, in his entry for 2 September 1666. Of Wheatley's three notes on that day, only the third is about virginals, and it only explains what a virginal was."
     supporting: ["1666-09-02"]
   - id: q35
     type: unanswerable
