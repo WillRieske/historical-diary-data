@@ -1,0 +1,7 @@
+{
+  "key": "q30--A",
+  "grading_prompt_version": 1,
+  "question": "How did Pepys's count of the years since he was cut for the stone change between his 26 March entries of 1664 and 1669?",
+  "reference_answer": "He counted exactly at first: six years in 1664, seven in 1665 and nine in 1667. By 1669 he no longer remembered how many years it was, and thought it about ten or eleven.",
+  "answer": "According to Samuel Pepys's diary, in his entry of 26 March 1664, he noted that it had been 11 years since he was cut for the stone. In his entry of 26 March 1669, he noted that it had been 16 years since he was cut for the stone."
+}

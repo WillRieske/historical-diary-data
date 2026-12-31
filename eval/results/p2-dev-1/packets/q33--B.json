@@ -1,0 +1,7 @@
+{
+  "key": "q33--B",
+  "grading_prompt_version": 1,
+  "question": "Is it Pepys or his editor Wheatley who remarks, on the day Charles II landed at Dover, that a King and all that belong to him are but just as others are?",
+  "reference_answer": "Pepys, in his entry for 25 May 1660, after a dog the King loved fouled the boat. The first editor's note on that day, Wheatley's, is about the King's dogs being stolen from him; the second is about Sir William Batten.",
+  "answer": "It is Pepys who remarks, on the day Charles II landed at Dover, that a King and all that belong to him are but just as others are.\n\n[P1] \"I had Mr. Darcy in my cabin and Dr. Clerke, who eat with me, told me how the King had given L50 to Mr. Sheply for my Lord\u2019s servants, and L500 among the officers and common men of the ship.\" (This passage does not directly answer the question, but it shows that Pepys is present and observing the King's actions.)\n[P1] \"which made us laugh, and me think that a King and all that belong to him are but just as others are\" (This is the exact quote from Pepys' diary that answers the question.)"
+}

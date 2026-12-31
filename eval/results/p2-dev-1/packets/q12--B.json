@@ -1,0 +1,7 @@
+{
+  "key": "q12--B",
+  "grading_prompt_version": 1,
+  "question": "How were the horses of Pepys's coach dressed for his May Day ride in 1669?",
+  "reference_answer": "Their manes and tails were tied with red ribbons.",
+  "answer": "The horses of Pepys's coach were dressed with their manes and tails tied with red ribbons, [P1] \"and the horses\u2019 manes and tails tied with red ribbons\"."
+}

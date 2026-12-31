@@ -1,0 +1,7 @@
+{
+  "key": "q01--C",
+  "grading_prompt_version": 1,
+  "question": "During the Great Fire, what did Pepys bury in a pit in the garden, and with whom?",
+  "reference_answer": "His wine and his Parmesan cheese (with some other things), in a pit he dug with Sir W. Pen, who put his own wine in it too.",
+  "answer": "Pepys buried wine and Parmazan cheese in a pit in the garden, and with Sir W. Pen.\n\n[P1] \"I my Parmazan cheese, as well as my wine and some other things.\" \n[P1] \"And in the evening Sir W. Pen and I did dig another, and put our wine in it;\""
+}

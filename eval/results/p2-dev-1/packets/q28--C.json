@@ -1,0 +1,7 @@
+{
+  "key": "q28--C",
+  "grading_prompt_version": 1,
+  "question": "What weekly numbers of plague deaths does Pepys record on 20 July, 3 August, 31 August and 20 September 1665, and how do they compare?",
+  "reference_answer": "Each is higher than the one before: 1,089 on 20 July, 2,020 on 3 August, 6,102 on 31 August and 7,165 on 20 September, which was in the biggest Bill yet.",
+  "answer": "Pepys records the following weekly numbers of plague deaths:\n\n* 20 July 1665: \"Sad at the newes that seven or eight houses in Bazing Hall street, are shut up of the plague.\" [P4]\n* 3 August 1665: Not in the sources.\n* 31 August 1665: \"the plague having a great encrease this week, beyond all expectation of almost 2,000, making the general Bill 7,000, odd 100; and the plague above 6,000.\" [P6]\n* 20 September 1665: Not in the sources.\n\nNote that Pepys does not record the weekly number of plague deaths for 3 August and 20 September 1665."
+}

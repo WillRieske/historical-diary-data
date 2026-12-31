@@ -1,0 +1,7 @@
+{
+  "key": "q16--B",
+  "grading_prompt_version": 1,
+  "question": "On what date did Pepys learn that his uncle Robert had died, and when had the uncle died?",
+  "reference_answer": "He learned it on 6 July 1661; his uncle had died the day before, 5 July.",
+  "answer": "Pepys learned that his uncle Robert had died on March 12, 1666, [P1] \"This day I hear my Uncle Talbot Pepys died the last week, and was buried.\" \nThe uncle died the last week of March 1666, [P1] \"This day I hear my Uncle Talbot Pepys died the last week, and was buried.\""
+}

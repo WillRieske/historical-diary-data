@@ -1,0 +1,7 @@
+{
+  "key": "q31--C",
+  "grading_prompt_version": 1,
+  "question": "Is it Pepys or his editor Wheatley who says that the East India Company presented 2 lbs. of tea to Charles II in 1660?",
+  "reference_answer": "Wheatley, in his note on the entry for 25 September 1660, which cites Boyne's Trade Tokens and Birdwood. Pepys says only that he sent for a cup of tea, a China drink he had never drunk before.",
+  "answer": "It is Wheatley who says that the East India Company presented 2 lbs. of tea to Charles II in 1660.\n\nThe passage [P1] states: \"The English \u201cEast India Company\u201d purchased and presented 2 lbs. of tea to Charles II. in 1660,\" wheatley, 1660-09-25.\n\nThis passage directly attributes the statement to Wheatley's editor, indicating that it is Wheatley who says this."
+}

@@ -1,0 +1,7 @@
+{
+  "key": "q16--C",
+  "grading_prompt_version": 1,
+  "question": "On what date did Pepys learn that his uncle Robert had died, and when had the uncle died?",
+  "reference_answer": "He learned it on 6 July 1661; his uncle had died the day before, 5 July.",
+  "answer": "Pepys learned that his uncle Robert had died on July 6, 1661 [P3]. \"Waked this morning with news, brought me by a messenger on purpose, that my uncle Robert is dead\" [P3]. His uncle Robert had died the day before, on July 5, 1661 [P3]. \"so I rose sorry in some respect, glad in my expectations in another respect. So I made myself ready, went and told my uncle Wight, my Lady, and some others thereof, and bought me a pair of boots in St. Martin\u2019s, and got myself ready, and then to the Post House and set out about eleven and twelve o\u2019clock, taking the messenger with me, and so we rode and got well by nine o\u2019clock to Brampton, where I found my father well. My uncle\u2019s corps in a coffin standing upon joynt-stools in the chimney in the hall; but it begun to smell, and so I caused it to be set forth in the yard all night, and watched by two men.\""
+}

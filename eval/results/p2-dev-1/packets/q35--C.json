@@ -1,0 +1,7 @@
+{
+  "key": "q35--C",
+  "grading_prompt_version": 1,
+  "question": "What name does Pepys give for the baker in Pudding Lane in whose house the Great Fire began?",
+  "reference_answer": "None. The diary does not name him: Pepys says only that the fire began in the King's baker's house in Pudding Lane.",
+  "answer": "The baker in Pudding Lane in whose house the Great Fire began is the King's baker, [P4]. \n\nThe King's baker is the master of the house, [P3]. \n\nThe King's baker's house is in Pudding-lane, [P4]. \n\nThe King's baker is the master of the house, his son, and his daughter, [P3]. \n\nThe King's baker's house is the house where the fire began, [P4]."
+}

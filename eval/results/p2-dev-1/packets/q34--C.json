@@ -1,0 +1,7 @@
+{
+  "key": "q34--C",
+  "grading_prompt_version": 1,
+  "question": "Is it Pepys or his editor Wheatley who observes that, during the Great Fire, hardly one boat in three carrying the goods of a house was without a pair of virginals?",
+  "reference_answer": "Pepys, in his entry for 2 September 1666. Of Wheatley's three notes on that day, only the third is about virginals, and it only explains what a virginal was.",
+  "answer": "It is Pepys who observes that, during the Great Fire, hardly one boat in three carrying the goods of a house was without a pair of virginals.\n\nThe observation is made in the following passage: \"River full of lighters and boats taking in goods, and good goods swimming in the water, and only I observed that hardly one lighter or boat in three that had the goods of a house in, but there was a pair of Virginalls in it.\" [P6]"
+}

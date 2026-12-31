@@ -1,0 +1,37 @@
+{
+  "run_id": "p2-dev-1",
+  "questions_sha256": "4f7d9acc7bb57b68b8f6273668456968cb93c90312bc0e95d084110680469277",
+  "questions": 40,
+  "answerable": 34,
+  "final": false,
+  "limit": null,
+  "min_score": null,
+  "endpoint": "default",
+  "model": "llama3.1:8b-instruct-q4_K_M",
+  "models_sha256": "absent",
+  "context_budget": {
+    "num_ctx": 8192,
+    "passage_budget": 7538
+  },
+  "index": {
+    "built_at": "2026-12-31T07:01:56.032Z",
+    "classification": "public",
+    "code_commit": "aeba5390449890f6f3e8667893ef330157ad6e0e",
+    "data_commit": "63833469425401322a0e2fdff58adf8eb52a98df",
+    "dimensions": "768",
+    "documents": "5358",
+    "embedder_runtime": "fastembed 0.10.0, onnx batch 1",
+    "embedding_model": "fastembed:nomic-ai/nomic-embed-text-v1.5-Q:85230b60",
+    "format_version": "1",
+    "passages": "7853",
+    "skipped_documents": "0"
+  },
+  "data_repo_head": "63833469425401322a0e2fdff58adf8eb52a98df",
+  "code_tree": "9c2fbcfbf59802a5dc6a6c2d398491f7d949047f 130c52204d23ae8bb7aa15accb0c11b8618806f4 3224edacc452375c32e07de446478468caaf521f c3e722ad8ee9916b4455a69656de02b5ae1dfd8e",
+  "code_dirty": false,
+  "setups": [
+    "A",
+    "B",
+    "C"
+  ]
+}

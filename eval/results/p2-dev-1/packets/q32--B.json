@@ -1,0 +1,7 @@
+{
+  "key": "q32--B",
+  "grading_prompt_version": 1,
+  "question": "Is it Pepys or his editor Wheatley who says that the first English professional actress was Mrs. Coleman?",
+  "reference_answer": "Wheatley, in his note on the entry for 3 January 1661. Pepys says only that it was the first time he ever saw women come upon the stage.",
+  "answer": "It is Wheatley who says that the first English professional actress was Mrs. Coleman.\n\nThe passage [P2] states: \"The first English professional actress was Mrs. Coleman, who acted Ianthe in Davenant\u2019s \u201cSiege of Rhodes,\u201d at Rutland House in 1656.\""
+}

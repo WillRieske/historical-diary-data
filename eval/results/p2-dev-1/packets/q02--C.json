@@ -1,0 +1,7 @@
+{
+  "key": "q02--C",
+  "grading_prompt_version": 1,
+  "question": "On the day of Charles II's coronation, how long did Pepys sit in Westminster Abbey before the King came in?",
+  "reference_answer": "From past 4 until 11, on a great scaffold across the north end of the Abbey.",
+  "answer": "Pepys sat in Westminster Abbey from past 4 till 11 before the King came in, which is a total of 7 hours, [P2]."
+}
