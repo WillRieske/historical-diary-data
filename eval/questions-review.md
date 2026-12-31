@@ -28,7 +28,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
 
 ## Single fact (12)
 
-### 1. `fire-burial`
+### `q01`
 
 - [ ] checked
 - **Type:** `single_fact`
@@ -38,7 +38,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
   - **1666-09-04** (`notes/pepys/1666/09/04.md`)
     > And in the evening Sir W. Pen and I did dig another, and put our wine in it; and I my Parmazan cheese, as well as my wine and some other things.
 
-### 2. `coronation-wait`
+### `q02`
 
 - [ ] checked
 - **Type:** `single_fact`
@@ -48,7 +48,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
   - **1661-04-23** (`notes/pepys/1661/04/23.md`)
     > did get up into a great scaffold across the North end of the Abbey, where with a great deal of patience I sat from past 4 till 11 before the King came in.
 
-### 3. `naseby-renamed`
+### `q03`
 
 - [ ] checked
 - **Type:** `single_fact`
@@ -58,7 +58,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
   - **1660-05-23** (`notes/pepys/1660/05/23.md`)
     > After dinner the King and Duke altered the name of some of the ships, viz. the Nazeby into Charles; the Richard, James;
 
-### 4. `harrison-execution`
+### `q04`
 
 - [ ] checked
 - **Type:** `single_fact`
@@ -68,7 +68,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
   - **1660-10-13** (`notes/pepys/1660/10/13.md`)
     > I went out to Charing Cross, to see Major-general Harrison hanged, drawn; and quartered; which was done there, he looking as cheerful as any man could do in that condition. He was presently cut down, and his head and heart shown to the people, at which there was great shouts of joy.
 
-### 5. `midsummer-opinion`
+### `q05`
 
 - [ ] checked
 - **Type:** `single_fact`
@@ -78,7 +78,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
   - **1662-09-29** (`notes/pepys/1662/09/29.md`)
     > and then to the King’s Theatre, where we saw “Midsummer’s Night’s Dream,” which I had never seen before, nor shall ever again, for it is the most insipid ridiculous play that ever I saw in my life. I saw, I confess, some good dancing and some handsome women, which was all my pleasure.
 
-### 6. `periwig-plague-fear`
+### `q06`
 
 - [ ] checked
 - **Type:** `single_fact`
@@ -88,7 +88,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
   - **1665-09-03** (`notes/pepys/1665/09/03.md`)
     > a wonder what will be the fashion after the plague is done, as to periwiggs, for nobody will dare to buy any haire, for fear of the infection, that it had been cut off of the heads of people dead of the plague.
 
-### 7. `medway-gold`
+### `q07`
 
 - [ ] checked
 - **Type:** `single_fact`
@@ -98,7 +98,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
   - **1667-06-13** (`notes/pepys/1667/06/13.md`)
     > which put me into such a fear, that I presently resolved of my father’s and wife’s going into the country; and, at two hours’ warning, they did go by the coach this day, with about L1300 in gold in their night-bag.
 
-### 8. `diary-end-reason`
+### `q08`
 
 - [ ] checked
 - **Type:** `single_fact`
@@ -109,7 +109,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
     > And thus ends all that I doubt I shall ever be able to do with my own eyes in the keeping of my journal, I being not able to do it any longer, having done now so long as to undo my eyes almost every time that I take a pen in my hand; and, therefore, whatever comes of it, I must forbear: and, therefore, resolve, from this time forward, to have it kept by my people in long-hand
     > And so I betake myself to that course, which is almost as much as to see myself go into my grave: for which, and all the discomforts that will accompany my being blind, the good God prepare me!
 
-### 9. `fire-woken`
+### `q09`
 
 - [ ] checked
 - **Type:** `single_fact`
@@ -119,7 +119,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
   - **1666-09-02** (`notes/pepys/1666/09/02.md`)
     > Some of our mayds sitting up late last night to get things ready against our feast to-day, Jane called us up about three in the morning, to tell us of a great fire they saw in the City.
 
-### 10. `plague-houses-tobacco`
+### `q10`
 
 - [ ] checked
 - **Type:** `single_fact`
@@ -129,7 +129,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
   - **1665-06-07** (`notes/pepys/1665/06/07.md`)
     > This day, much against my will, I did in Drury Lane see two or three houses marked with a red cross upon the doors, and “Lord have mercy upon us” writ there; which was a sad sight to me, being the first of the kind that, to my remembrance, I ever saw. It put me into an ill conception of myself and my smell, so that I was forced to buy some roll-tobacco to smell to and chaw, which took away the apprehension.
 
-### 11. `nelly-may-day`
+### `q11`
 
 - [ ] checked
 - **Type:** `single_fact`
@@ -139,7 +139,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
   - **1667-05-01** (`notes/pepys/1667/05/01.md`)
     > and saw pretty Nelly standing at her lodgings’ door in Drury-lane in her smock sleeves and bodice, looking upon one: she seemed a mighty pretty creature.
 
-### 12. `may-day-coach`
+### `q12`
 
 - [ ] checked
 - **Type:** `single_fact`
@@ -151,7 +151,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
 
 ## Time based (8)
 
-### 13. `first-tea`
+### `q13`
 
 - [ ] checked
 - **Type:** `time_based`
@@ -161,7 +161,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
   - **1660-09-25** (`notes/pepys/1660/09/25.md`)
     > And afterwards I did send for a cup of tee’ (a China drink) of which I never had drank before, and went away.
 
-### 14. `first-women-on-stage`
+### `q14`
 
 - [ ] checked
 - **Type:** `time_based`
@@ -171,7 +171,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
   - **1661-01-03** (`notes/pepys/1661/01/03.md`)
     > to the Theatre, where was acted “Beggars’ Bush,” it being very well done; and here the first time that ever I saw women come upon the stage.
 
-### 15. `king-lands-dover`
+### `q15`
 
 - [ ] checked
 - **Type:** `time_based`
@@ -181,7 +181,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
   - **1660-05-25** (`notes/pepys/1660/05/25.md`)
     > in a boat by ourselves, and so got on shore when the King did, who was received by General Monk with all imaginable love and respect at his entrance upon the land of Dover.
 
-### 16. `uncle-robert-death`
+### `q16`
 
 - [ ] checked
 - **Type:** `time_based`
@@ -191,7 +191,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
   - **1661-07-06** (`notes/pepys/1661/07/06.md`)
     > Waked this morning with news, brought me by a messenger on purpose, that my uncle Robert is dead, and died yesterday; so I rose sorry in some respect, glad in my expectations in another respect.
 
-### 17. `mother-death-news`
+### `q17`
 
 - [ ] checked
 - **Type:** `time_based`
@@ -204,7 +204,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
     > So I home, and there up to my wife in our chamber, and there received from my brother the newes of my mother’s dying on Monday, about five or six o’clock in the afternoon
 - **Note:** The entry says "on Monday"; 25 March is my reckoning (27 March 1667 was a Wednesday, counting from Sunday 2 September 1666). The 25 March entry is listed because it shows she was dying two days before.
 
-### 18. `royal-charles-news`
+### `q18`
 
 - [ ] checked
 - **Type:** `time_based`
@@ -214,7 +214,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
   - **1667-06-12** (`notes/pepys/1667/06/12.md`)
     > where all our hearts do now ake; for the newes is true, that the Dutch have broke the chaine and burned our ships, and particularly “The Royal Charles,” other particulars I know not, but most sad to be sure.
 
-### 19. `romeo-juliet-date`
+### `q19`
 
 - [ ] checked
 - **Type:** `time_based`
@@ -224,7 +224,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
   - **1662-03-01** (`notes/pepys/1662/03/01.md`)
     > and thence to the Opera, and there saw “Romeo and Juliet,” the first time it was ever acted; but it is a play of itself the worst that ever I heard in my life, and the worst acted that ever I saw these people do
 
-### 20. `fire-to-burial-days`
+### `q20`
 
 - [ ] checked
 - **Type:** `time_based`
@@ -238,7 +238,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
 
 ## Aggregation (5)
 
-### 21. `hamlet-1661`
+### `q21`
 
 - [ ] checked
 - **Type:** `aggregation`
@@ -253,7 +253,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
     > my wife and I to the Opera, and saw “Hamlett” well performed.
 - **Note:** Completeness: a search of every 1661 entry for "Haml" finds these three days and no other.
 
-### 22. `tempest-1667`
+### `q22`
 
 - [ ] checked
 - **Type:** `aggregation`
@@ -268,7 +268,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
     > I all alone to the Duke of York’s house, and saw “The Tempest,” which, as often as I have seen it, I do like very well, and the house very full.
 - **Note:** Completeness: a search of every 1667 entry for "Tempest" finds these three days and no other.
 
-### 23. `comet-december-1664`
+### `q23`
 
 - [ ] checked
 - **Type:** `aggregation`
@@ -290,7 +290,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
     > The Comet appeared again to-night, but duskishly.
 - **Note:** Completeness: a search of every 1664 entry for "comet" or "blazing" finds these six days and no other.
 
-### 24. `beauty-retire-1666`
+### `q24`
 
 - [ ] checked
 - **Type:** `aggregation`
@@ -309,7 +309,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
     > After dinner I did give him my song, “Beauty retire,” which he has often desired of me, and without flattery I think is a very good song.
 - **Note:** Completeness: a search of every 1666 entry for "Beauty retire" (with or without a comma) finds these five days and no other. He also mentions the song on 9 December 1665, which the question leaves out.
 
-### 25. `year-end-worth`
+### `q25`
 
 - [ ] checked
 - **Type:** `aggregation`
@@ -325,7 +325,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
 
 ## Change over time (5)
 
-### 26. `macbeth-opinion`
+### `q26`
 
 - [ ] checked
 - **Type:** `change_over_time`
@@ -342,7 +342,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
     > Here we saw “Macbeth,” which, though I have seen it often, yet is it one of the best plays for a stage, and variety of dancing and musique, that ever I saw.
 - **Note:** He saw it twice more in 1667 (16 October and 6 November), when a poor actor stood in for Betterton; the answer does not need those days.
 
-### 27. `nell-comic-serious`
+### `q27`
 
 - [ ] checked
 - **Type:** `change_over_time`
@@ -354,7 +354,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
   - **1667-08-22** (`notes/pepys/1667/08/22.md`)
     > where I find Nell come again, which I am glad of; but was most infinitely displeased with her being put to act the Emperour’s daughter; which is a great and serious part, which she do most basely.
 
-### 28. `plague-weekly-1665`
+### `q28`
 
 - [ ] checked
 - **Type:** `change_over_time`
@@ -370,7 +370,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
   - **1665-09-20** (`notes/pepys/1665/09/20.md`)
     > the Duke showed us the number of the plague this week, brought in the last night from the Lord Mayor; that it is encreased about 600 more than the last, which is quite contrary to all our hopes and expectations, from the coldness of the late season. For the whole general number is 8,297, and of them the plague 7,165; which is more in the whole by above 50, than the biggest Bill yet;
 
-### 29. `worth-1660`
+### `q29`
 
 - [ ] checked
 - **Type:** `change_over_time`
@@ -387,7 +387,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
     > I take myself now to be worth L300 clear in money, and all my goods and all manner of debts paid, which are none at all.
 - **Note:** The year-end figure is in the summary that opens the 1 January 1661 note, so that day is a supporting entry.
 
-### 30. `stone-feast-count`
+### `q30`
 
 - [ ] checked
 - **Type:** `change_over_time`
@@ -405,7 +405,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
 
 ## Attribution (4)
 
-### 31. `att-tea-east-india`
+### `q31`
 
 - [ ] checked
 - **Type:** `attribution`, `source: wheatley`
@@ -416,7 +416,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
     > The English “East India Company” purchased and presented 2 lbs. of tea to Charles II. in 1660, and 23 lbs. in 1666.
 - **Note:** For contrast, Pepys's own words that day: "And afterwards I did send for a cup of tee’ (a China drink) of which I never had drank before, and went away."
 
-### 32. `att-first-actress`
+### `q32`
 
 - [ ] checked
 - **Type:** `attribution`, `source: wheatley`
@@ -427,7 +427,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
     > After the Restoration the acting of female characters by women became common. The first English professional actress was Mrs. Coleman, who acted Ianthe in Davenant’s “Siege of Rhodes,” at Rutland House in 1656.
 - **Note:** For contrast, Pepys's own words that day: "and here the first time that ever I saw women come upon the stage."
 
-### 33. `att-king-dog`
+### `q33`
 
 - [ ] checked
 - **Type:** `attribution`
@@ -438,7 +438,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
     > with a dog that the King loved, (which [dirted] the boat, which made us laugh, and me think that a King and all that belong to him are but just as others are)
 - **Note:** For contrast, Wheatley's note that day begins: "Charles II.’s love of dogs is well known, but it is not so well known that his dogs were continually being stolen from him."
 
-### 34. `att-virginals-boats`
+### `q34`
 
 - [ ] checked
 - **Type:** `attribution`
@@ -451,7 +451,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
 
 ## Unanswerable (6)
 
-### 35. `una-baker-name`
+### `q35`
 
 - [ ] checked
 - **Type:** `unanswerable`
@@ -461,7 +461,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
 - **Supporting entries:** none (unanswerable)
 - **Note:** General history names Thomas Farriner. A search of every note in the corpus (Pepys, Wheatley, Wesley, Parker) for "Farriner", "Farynor" and like spellings finds nothing. The nearest passage, 2 September 1666: "who tells me that it begun this morning in the King’s baker’s’ house in Pudding-lane"
 
-### 36. `una-bunyan`
+### `q36`
 
 - [ ] checked
 - **Type:** `unanswerable`
@@ -471,7 +471,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
 - **Supporting entries:** none (unanswerable)
 - **Note:** A search of every note in the corpus for "Bunyan" finds nothing.
 
-### 37. `una-eyam`
+### `q37`
 
 - [ ] checked
 - **Type:** `unanswerable`
@@ -481,7 +481,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
 - **Supporting entries:** none (unanswerable)
 - **Note:** A search of every note in the corpus for "Eyam" finds nothing, and a search of Pepys's 1665 and 1666 entries for "Derbyshire" finds nothing.
 
-### 38. `una-paradise-lost`
+### `q38`
 
 - [ ] checked
 - **Type:** `unanswerable`
@@ -491,7 +491,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
 - **Supporting entries:** none (unanswerable)
 - **Note:** A search of every note in the corpus for "Paradise Lost" finds nothing. "Milton" occurs once in Pepys (12 August 1665), as a place the Court is to go to, and once in Wheatley's notes (11 February 1661), on how old the word "telescope" is.
 
-### 39. `una-stuyvesant`
+### `q39`
 
 - [ ] checked
 - **Type:** `unanswerable`
@@ -501,7 +501,7 @@ This sheet is for checking `eval/questions.yaml` by hand. It lists all 40 questi
 - **Supporting entries:** none (unanswerable)
 - **Note:** General history names Peter Stuyvesant. A search of every note in the corpus for "Stuyvesant" finds nothing. The nearest passage, 29 September 1664: "Nay they say that we have beat them out of the New Netherlands too;"
 
-### 40. `una-wife-death`
+### `q40`
 
 - [ ] checked
 - **Type:** `unanswerable`
