@@ -1,2 +1,6 @@
 state/
 .build/
+# A benchmark run's lock files and half-written files (P2 plan, before Task 19).
+eval/results/**/running.lock
+eval/results/**/grader.lock
+eval/results/**/*.partial
