@@ -1,0 +1,8 @@
+{
+  "key": "q10--C",
+  "verdict": "correct",
+  "reason": "The answer states Pepys bought roll-tobacco to smell and chew (chaw), which took away his apprehension, matching the reference with no contradictions.",
+  "grader": "claude-code:claude-sonnet-5-5",
+  "claude_version": "2.1.197 (Claude Code)",
+  "grading_prompt_version": 1
+}

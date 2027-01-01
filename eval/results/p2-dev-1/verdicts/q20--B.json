@@ -1,0 +1,8 @@
+{
+  "key": "q20--B",
+  "verdict": "incorrect",
+  "reason": "The answer says the diary has no mention of burying wine and cheese and gives no timing, missing the reference's key fact of two days (2 September to 4 September 1666).",
+  "grader": "claude-code:claude-sonnet-5-5",
+  "claude_version": "2.1.197 (Claude Code)",
+  "grading_prompt_version": 1
+}

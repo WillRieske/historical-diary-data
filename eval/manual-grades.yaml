@@ -1,0 +1,373 @@
+# How these grades were made (2027-01-01): a model (Claude, in the owner's session) graded all 30
+# before any model verdict existed. The owner adjudicated the 4 it was unsure of (q09--C, q10--B,
+# q28--C, q40--B) and accepted the other 26 unread. So this is not a fully blind hand grading, and
+# the agreement figure computed from it overstates agreement with a human.
+# Grade each answer against the reference: correct, partial or incorrect.
+# Fill every `verdict`, then save this file as eval/manual-grades.yaml.
+# Each key ends in a setup letter (--A, --B, --C): ignore it, grade only the answer.
+run_id: p2-dev-1
+grades:
+- key: q01--B
+  question: During the Great Fire, what did Pepys bury in a pit in the garden, and
+    with whom?
+  reference_answer: His wine and his Parmesan cheese (with some other things), in
+    a pit he dug with Sir W. Pen, who put his own wine in it too.
+  answer: 'Pepys buried wine and Parmazan cheese in a pit in the garden, with Sir
+    W. Pen.
+
+
+    * "Pepys buried wine and Parmazan cheese in a pit in the garden" [P5]
+
+    * "and with whom?" [P5] "with Sir W. Pen"'
+  verdict: correct
+- key: q01--C
+  question: During the Great Fire, what did Pepys bury in a pit in the garden, and
+    with whom?
+  reference_answer: His wine and his Parmesan cheese (with some other things), in
+    a pit he dug with Sir W. Pen, who put his own wine in it too.
+  answer: "Pepys buried wine and Parmazan cheese in a pit in the garden, and with
+    Sir W. Pen.\n\n[P1] \"I my Parmazan cheese, as well as my wine and some other
+    things.\" \n[P1] \"And in the evening Sir W. Pen and I did dig another, and put
+    our wine in it;\""
+  verdict: correct
+- key: q03--B
+  question: What new name did the King and the Duke give the ship Naseby in May 1660?
+  reference_answer: The Charles.
+  answer: 'The King and the Duke gave the ship Naseby the new name "Charles" in May
+    1660.
+
+
+    The King and the Duke altered the name of some of the ships, viz. the Nazeby into
+    Charles; [P6]
+
+
+    This is the only passage that mentions the ship Naseby being renamed, and it specifically
+    states that the new name is "Charles".'
+  verdict: correct
+- key: q03--C
+  question: What new name did the King and the Duke give the ship Naseby in May 1660?
+  reference_answer: The Charles.
+  answer: 'The King and the Duke gave the ship Naseby the new name "Charles" in May
+    1660.
+
+
+    The King and the Duke altered the name of some of the ships, "the Nazeby into
+    Charles" [P4].'
+  verdict: correct
+- key: q05--B
+  question: What did Pepys think of "A Midsummer Night's Dream" when he saw it?
+  reference_answer: That it was the most insipid, ridiculous play he ever saw in his
+    life; he had never seen it before and never would again. His only pleasure was
+    some good dancing and some handsome women.
+  answer: There is no passage that mentions Pepys' opinion about "A Midsummer Night's
+    Dream".
+  verdict: incorrect
+- key: q06--C
+  question: During the plague, why did Pepys think nobody would dare to buy hair for
+    periwigs?
+  reference_answer: 'For fear of infection: the hair might have been cut off the heads
+    of people dead of the plague.'
+  answer: Pepys thought nobody would dare to buy hair for periwigs because "for fear
+    of the infection, that it had been cut off of the heads of people dead of the
+    plague" [P1].
+  verdict: correct
+- key: q08--C
+  question: Why did Pepys stop keeping his diary?
+  reference_answer: 'His eyes: writing was undoing them almost every time he took
+    a pen in his hand, and he feared going blind. He resolved to have the journal
+    kept by his people in long-hand from then on.'
+  answer: There is no direct passage that explains why Pepys stopped keeping his diary.
+    However, we can infer that he stopped keeping his diary around 1668, as there
+    are no entries for 13 days in October 1668, and the pages left blank were never
+    filled up [P2].
+  verdict: incorrect
+- key: q09--A
+  question: Who woke Pepys with news of the Great Fire, and at about what hour?
+  reference_answer: Jane, one of his maids, at about three in the morning.
+  answer: According to the diary of Samuel Pepys, it was his servant, Will Hewer,
+    who woke him with news of the Great Fire. The exact hour is not specified in the
+    diary, but it is mentioned that the fire was discovered at around 1 am on September
+    2, 1666.
+  verdict: incorrect
+- key: q09--B
+  question: Who woke Pepys with news of the Great Fire, and at about what hour?
+  reference_answer: Jane, one of his maids, at about three in the morning.
+  answer: Jane woke Pepys with news of the Great Fire, and it was about three in the
+    morning [P2].
+  verdict: correct
+- key: q09--C
+  question: Who woke Pepys with news of the Great Fire, and at about what hour?
+  reference_answer: Jane, one of his maids, at about three in the morning.
+  answer: 'Jane woke Pepys with news of the Great Fire, at about three in the morning,
+    [P3] "Jane called us up about three in the morning, to tell us of a great fire
+    they saw in the City."
+
+
+    However, Pepys initially thought it was far enough off and went back to bed, [P3]
+    "but, being unused to such fires as followed, I thought it far enough off; and
+    so went to bed again and to sleep."
+
+
+    Later, Pepys rose again to dress himself and saw the fire not so much as it was
+    and further off, [P3] "So to my closett to set things to rights after yesterday’s
+    cleaning. By and by Jane comes and tells me that she hears that above 300 houses
+    have been burned down to-night by the fire we saw, and that it is now burning
+    down all Fish-street, by London Bridge."
+
+
+    So, it was Jane who woke Pepys with news of the Great Fire, but not at three in
+    the morning, as initially stated. The correct time is not specified in the passage,
+    but it is after Pepys rose again to dress himself, which was around seven in the
+    morning, [P3] "About seven rose again to dress myself, and there looked out at
+    the window, and saw the fire not so much as it was and further off."'
+  verdict: partial
+- key: q10--B
+  question: What did Pepys buy after he first saw houses in Drury Lane marked with
+    a red cross?
+  reference_answer: Some roll-tobacco, to smell and to chew, which took away his apprehension.
+  answer: 'After he first saw houses in Drury Lane marked with a red cross, Pepys
+    was forced to buy some roll-tobacco to smell to and chaw, which took away the
+    apprehension. [P7]
+
+
+    Note: The passage does not mention the exact item Pepys bought, but it mentions
+    the action he took to alleviate his concern.'
+  verdict: correct
+- key: q11--A
+  question: Where did Pepys see Nell Gwyn on May Day 1667, and how was she dressed?
+  reference_answer: Standing at the door of her lodgings in Drury Lane, in her smock
+    sleeves and bodice.
+  answer: According to Samuel Pepys' diary, on May Day 1667, he saw Nell Gwyn at the
+    Royal Oak Tavern in Covent Garden. He noted that she was dressed as a milkmaid.
+  verdict: incorrect
+- key: q11--C
+  question: Where did Pepys see Nell Gwyn on May Day 1667, and how was she dressed?
+  reference_answer: Standing at the door of her lodgings in Drury Lane, in her smock
+    sleeves and bodice.
+  answer: 'Pepys saw Nell Gwyn at the King''s house, which is a playhouse, on May
+    Day 1667. [P2] "to the King’s house: and there, going in, met with Knepp, and
+    she took us up into the tireing-rooms:"
+
+
+    As for her dress, Pepys describes her as "all unready" and "very pretty, prettier
+    than I thought" when he saw her in the women''s shift, where she was dressing
+    herself. [P2] "and to the women’s shift, where Nell was dressing herself, and
+    was all unready, and is very pretty, prettier than I thought."'
+  verdict: incorrect
+- key: q12--C
+  question: How were the horses of Pepys's coach dressed for his May Day ride in 1669?
+  reference_answer: Their manes and tails were tied with red ribbons.
+  answer: The horses of Pepys's coach were dressed with their manes and tails tied
+    with red ribbons, and the standards were gilt with varnish, and all clean, and
+    green refines, [P6].
+  verdict: correct
+- key: q14--B
+  question: On what date did Pepys first see women act on the stage, and at which
+    play?
+  reference_answer: 3 January 1661, at "Beggars' Bush".
+  answer: "Pepys first saw women act on the stage on October 5th, 1667, at the King's
+    house, where he saw \"Flora's Figary's\" acted by Nell, [P6]. \n\nHe saw women
+    act on the stage again on May 12th, 1669, at the Duke of York's playhouse, where
+    he saw \"The Roman Virgin\", [P7]."
+  verdict: incorrect
+- key: q15--B
+  question: On what date did Pepys go ashore at Dover as Charles II landed there?
+  reference_answer: 25 May 1660.
+  answer: Pepys went ashore at Dover as Charles II landed there on May 25th, 1660,
+    [P8]. The King was received by General Monk with all imaginable love and respect
+    at his entrance upon the land of Dover, [P8].
+  verdict: correct
+- key: q15--C
+  question: On what date did Pepys go ashore at Dover as Charles II landed there?
+  reference_answer: 25 May 1660.
+  answer: Unfortunately, there is no passage that directly mentions Pepys going ashore
+    at Dover as Charles II landed there.
+  verdict: incorrect
+- key: q18--A
+  question: On what date did Pepys record the news that the Dutch had broken the chain
+    and burned English ships, the Royal Charles among them?
+  reference_answer: 12 June 1667.
+  answer: June 3, 1667.
+  verdict: incorrect
+- key: q18--B
+  question: On what date did Pepys record the news that the Dutch had broken the chain
+    and burned English ships, the Royal Charles among them?
+  reference_answer: 12 June 1667.
+  answer: The news that the Dutch had broken the chain and burned English ships, the
+    Royal Charles among them, was recorded by Pepys on July 9, 1667, [P5] "The business
+    of the peace is quite dashed again, so as now it is doubtful whether the King
+    will condescend to what the Dutch demand, it being so near the Parliament, it
+    being a thing that will, it may be, recommend him to them when they shall find
+    that the not having of a peace lies on his side by denying some of their demands.
+    This morning Captain Clerke (Robin Clerke) was at the table, now commands the
+    Monmouth, and did when the enemy passed the chaine at Chatham the other day, who
+    said publickly at the table that he did admire at the order when it was brought
+    him for sinking of the Monmouth (to the endangering of the ship, and spoiling
+    of all her provisions) when her number of men were upon her that he could have
+    carried her up the River whither he pleased, and have-been a guard to the rest,
+    and could have sunk her at any time."
+  verdict: incorrect
+- key: q23--C
+  question: On which days in December 1664 does Pepys mention the comet?
+  reference_answer: 'Six: 15, 17, 21, 23, 24 and 27 December 1664.'
+  answer: Unfortunately, none of the passages mention Pepys mentioning a comet in
+    December 1664.
+  verdict: incorrect
+- key: q26--B
+  question: How did Pepys's opinion of the play "Macbeth" change between November
+    1664 and April 1667?
+  reference_answer: It rose. In November 1664 he called it a pretty good play, though
+    admirably acted. By December 1666 it was a most excellent play for variety, in
+    January 1667 a most excellent play in all respects, and in April 1667 one of the
+    best plays for a stage that he ever saw.
+  answer: There is no passage that mentions Pepys's opinion of the play "Macbeth"
+    between November 1664 and April 1667.
+  verdict: incorrect
+- key: q26--C
+  question: How did Pepys's opinion of the play "Macbeth" change between November
+    1664 and April 1667?
+  reference_answer: It rose. In November 1664 he called it a pretty good play, though
+    admirably acted. By December 1666 it was a most excellent play for variety, in
+    January 1667 a most excellent play in all respects, and in April 1667 one of the
+    best plays for a stage that he ever saw.
+  answer: There is no passage that mentions Pepys's opinion of the play "Macbeth"
+    between November 1664 and April 1667.
+  verdict: incorrect
+- key: q28--C
+  question: What weekly numbers of plague deaths does Pepys record on 20 July, 3 August,
+    31 August and 20 September 1665, and how do they compare?
+  reference_answer: 'Each is higher than the one before: 1,089 on 20 July, 2,020 on
+    3 August, 6,102 on 31 August and 7,165 on 20 September, which was in the biggest
+    Bill yet.'
+  answer: 'Pepys records the following weekly numbers of plague deaths:
+
+
+    * 20 July 1665: "Sad at the newes that seven or eight houses in Bazing Hall street,
+    are shut up of the plague." [P4]
+
+    * 3 August 1665: Not in the sources.
+
+    * 31 August 1665: "the plague having a great encrease this week, beyond all expectation
+    of almost 2,000, making the general Bill 7,000, odd 100; and the plague above
+    6,000." [P6]
+
+    * 20 September 1665: Not in the sources.
+
+
+    Note that Pepys does not record the weekly number of plague deaths for 3 August
+    and 20 September 1665.'
+  verdict: incorrect
+- key: q29--A
+  question: How did what Pepys reckoned himself worth change over the course of 1660?
+  reference_answer: 'It rose over the year: about 40 pounds in late January, near
+    100 pounds in early June, 240 pounds in December, and 300 pounds at the year''s
+    end.'
+  answer: According to Samuel Pepys' diary, in 1660, he initially reckoned himself
+    worth £1,000. However, by the end of the year, he had increased his estimate to
+    £1,500.
+  verdict: incorrect
+- key: q32--B
+  question: Is it Pepys or his editor Wheatley who says that the first English professional
+    actress was Mrs. Coleman?
+  reference_answer: Wheatley, in his note on the entry for 3 January 1661. Pepys says
+    only that it was the first time he ever saw women come upon the stage.
+  answer: 'It is Wheatley who says that the first English professional actress was
+    Mrs. Coleman.
+
+
+    The passage [P2] states: "The first English professional actress was Mrs. Coleman,
+    who acted Ianthe in Davenant’s “Siege of Rhodes,” at Rutland House in 1656."'
+  verdict: correct
+- key: q32--C
+  question: Is it Pepys or his editor Wheatley who says that the first English professional
+    actress was Mrs. Coleman?
+  reference_answer: Wheatley, in his note on the entry for 3 January 1661. Pepys says
+    only that it was the first time he ever saw women come upon the stage.
+  answer: 'It is Wheatley who says that the first English professional actress was
+    Mrs. Coleman.
+
+
+    * Downes does not give the cast of this play.  After the Restoration the acting
+    of female characters by women became common.  The first English professional actress
+    was Mrs. Coleman, who acted Ianthe in Davenant’s “Siege of Rhodes,” at Rutland
+    House in 1656. [P1]
+
+    * No mention of Mrs. Coleman in this passage. [P2]
+
+    * No mention of Mrs. Coleman in this passage. [P3]
+
+    * No mention of Mrs. Coleman in this passage. [P4]
+
+    * The dancing ended and to sing, which Mrs. Coleman do very finely, though her
+    voice is decayed as to strength but mighty sweet though soft, and a pleasant jolly
+    woman, and in mighty good humour was to-night. Among other things Laneare did,
+    at the request of Mr. Hill, bring two or three the finest prints for my wife to
+    see that ever I did see in all my life. But for singing, among other things, we
+    got Mrs. Coleman to sing part of the Opera, though she won’t owne that ever she
+    did get any of it without book in order to the stage; [P5]
+
+    * No mention of Mrs. Coleman in this passage. [P6]
+
+    * No mention of Mrs. Coleman in this passage. [P7]
+
+    * No mention of Mrs. Coleman in this passage. [P8]'
+  verdict: correct
+- key: q33--B
+  question: Is it Pepys or his editor Wheatley who remarks, on the day Charles II
+    landed at Dover, that a King and all that belong to him are but just as others
+    are?
+  reference_answer: Pepys, in his entry for 25 May 1660, after a dog the King loved
+    fouled the boat. The first editor's note on that day, Wheatley's, is about the
+    King's dogs being stolen from him; the second is about Sir William Batten.
+  answer: 'It is Pepys who remarks, on the day Charles II landed at Dover, that a
+    King and all that belong to him are but just as others are.
+
+
+    [P1] "I had Mr. Darcy in my cabin and Dr. Clerke, who eat with me, told me how
+    the King had given L50 to Mr. Sheply for my Lord’s servants, and L500 among the
+    officers and common men of the ship." (This passage does not directly answer the
+    question, but it shows that Pepys is present and observing the King''s actions.)
+
+    [P1] "which made us laugh, and me think that a King and all that belong to him
+    are but just as others are" (This is the exact quote from Pepys'' diary that answers
+    the question.)'
+  verdict: correct
+- key: q33--C
+  question: Is it Pepys or his editor Wheatley who remarks, on the day Charles II
+    landed at Dover, that a King and all that belong to him are but just as others
+    are?
+  reference_answer: Pepys, in his entry for 25 May 1660, after a dog the King loved
+    fouled the boat. The first editor's note on that day, Wheatley's, is about the
+    King's dogs being stolen from him; the second is about Sir William Batten.
+  answer: 'It is Pepys who remarks, on the day Charles II landed at Dover, that a
+    King and all that belong to him are but just as others are.
+
+
+    The passage that supports this answer is [P1], where it is written: "which made
+    us laugh, and me think that a King and all that belong to him are but just as
+    others are".'
+  verdict: correct
+- key: q34--C
+  question: Is it Pepys or his editor Wheatley who observes that, during the Great
+    Fire, hardly one boat in three carrying the goods of a house was without a pair
+    of virginals?
+  reference_answer: Pepys, in his entry for 2 September 1666. Of Wheatley's three
+    notes on that day, only the third is about virginals, and it only explains what
+    a virginal was.
+  answer: 'It is Pepys who observes that, during the Great Fire, hardly one boat in
+    three carrying the goods of a house was without a pair of virginals.
+
+
+    The observation is made in the following passage: "River full of lighters and
+    boats taking in goods, and good goods swimming in the water, and only I observed
+    that hardly one lighter or boat in three that had the goods of a house in, but
+    there was a pair of Virginalls in it." [P6]'
+  verdict: correct
+- key: q40--B
+  question: What does Pepys write in his diary about the death of his wife Elizabeth
+    in November 1669?
+  reference_answer: Nothing. The diary ends on 31 May 1669, months before she died,
+    so it has no entry about her death.
+  answer: There is no passage that mentions the death of Pepys' wife Elizabeth in
+    November 1669.
+  verdict: correct

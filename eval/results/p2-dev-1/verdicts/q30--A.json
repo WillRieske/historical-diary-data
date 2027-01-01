@@ -1,0 +1,8 @@
+{
+  "key": "q30--A",
+  "verdict": "incorrect",
+  "reason": "The answer gives 11 and 16 years, which contradicts the reference (six years in 1664; by 1669 he no longer remembered and guessed ten or eleven), and it misses the shift from exact counting to vague recollection.",
+  "grader": "claude-code:claude-sonnet-5-5",
+  "claude_version": "2.1.197 (Claude Code)",
+  "grading_prompt_version": 1
+}

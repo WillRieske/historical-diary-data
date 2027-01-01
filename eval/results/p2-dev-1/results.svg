@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="260">
+<style>text{font:12px sans-serif}</style>
+<rect x="30" y="220" width="60" height="0" fill="#4a6fa5"/>
+<text x="60.0" y="236" text-anchor="middle">A</text>
+<text x="60.0" y="216" text-anchor="middle">0%</text>
+<rect x="120" y="161" width="60" height="59" fill="#4a6fa5"/>
+<text x="150.0" y="236" text-anchor="middle">B</text>
+<text x="150.0" y="157" text-anchor="middle">29%</text>
+<rect x="210" y="149" width="60" height="71" fill="#4a6fa5"/>
+<text x="240.0" y="236" text-anchor="middle">C</text>
+<text x="240.0" y="145" text-anchor="middle">35%</text>
+</svg>

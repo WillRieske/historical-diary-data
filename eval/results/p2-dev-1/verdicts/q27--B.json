@@ -1,0 +1,8 @@
+{
+  "key": "q27--B",
+  "verdict": "partial",
+  "reason": "The answer correctly gives the August judgement (displeased, serious part, acted 'most basely'), but for 2 March it only says 'most excellently well' and omits the key point that he never hoped to see the like again, and it doesn't name Florimell; it contradicts nothing.",
+  "grader": "claude-code:claude-sonnet-5-5",
+  "claude_version": "2.1.197 (Claude Code)",
+  "grading_prompt_version": 1
+}

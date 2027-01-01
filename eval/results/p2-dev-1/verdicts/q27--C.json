@@ -1,0 +1,8 @@
+{
+  "key": "q27--C",
+  "verdict": "correct",
+  "reason": "The answer captures that Pepys praised her comic Maiden Queen part as unmatched and was most infinitely displeased with her serious Indian Emperor part, saying she did it most basely, matching the reference without contradiction.",
+  "grader": "claude-code:claude-sonnet-5-5",
+  "claude_version": "2.1.197 (Claude Code)",
+  "grading_prompt_version": 1
+}

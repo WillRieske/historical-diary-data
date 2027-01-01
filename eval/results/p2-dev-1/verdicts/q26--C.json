@@ -1,0 +1,8 @@
+{
+  "key": "q26--C",
+  "verdict": "incorrect",
+  "reason": "The answer claims no passage mentions Pepys's opinion of Macbeth, but the reference says his opinion rose from 'pretty good' in 1664 to 'one of the best plays' in 1667, so it misses the key facts.",
+  "grader": "claude-code:claude-sonnet-5-5",
+  "claude_version": "2.1.197 (Claude Code)",
+  "grading_prompt_version": 1
+}

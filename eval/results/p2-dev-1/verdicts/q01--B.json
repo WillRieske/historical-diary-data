@@ -1,0 +1,8 @@
+{
+  "key": "q01--B",
+  "verdict": "partial",
+  "reason": "The answer correctly gives the wine, Parmesan cheese and Sir W. Pen, but omits that Pen also put his own wine in the pit and that other things were buried.",
+  "grader": "claude-code:claude-sonnet-5-5",
+  "claude_version": "2.1.197 (Claude Code)",
+  "grading_prompt_version": 1
+}

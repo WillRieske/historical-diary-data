@@ -1,0 +1,8 @@
+{
+  "key": "q31--B",
+  "verdict": "partial",
+  "reason": "It correctly attributes the statement to Wheatley's note on the 25 September 1660 entry, but omits that Pepys says only that he sent for a cup of tea, a China drink he had never drunk before, and does not mention the Boyne and Birdwood citations.",
+  "grader": "claude-code:claude-sonnet-5-5",
+  "claude_version": "2.1.197 (Claude Code)",
+  "grading_prompt_version": 1
+}

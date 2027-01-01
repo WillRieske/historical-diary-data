@@ -1,0 +1,8 @@
+{
+  "key": "q28--B",
+  "verdict": "incorrect",
+  "reason": "The answer gives no number for 20 July, says 'above 6,000' for 3 August (reference 2,020), and gives 6,102 for 20 September (reference 7,165), with 6,102 being the 31 August figure, so it contradicts the reference and misses the rising trend.",
+  "grader": "claude-code:claude-sonnet-5-5",
+  "claude_version": "2.1.197 (Claude Code)",
+  "grading_prompt_version": 1
+}

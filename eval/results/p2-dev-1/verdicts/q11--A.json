@@ -1,0 +1,8 @@
+{
+  "key": "q11--A",
+  "verdict": "incorrect",
+  "reason": "The answer places Nell Gwyn at the Royal Oak Tavern in Covent Garden dressed as a milkmaid, contradicting the reference, which has her at the door of her Drury Lane lodgings in smock sleeves and bodice.",
+  "grader": "claude-code:claude-sonnet-5-5",
+  "claude_version": "2.1.197 (Claude Code)",
+  "grading_prompt_version": 1
+}

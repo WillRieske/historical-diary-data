@@ -1,0 +1,8 @@
+{
+  "key": "q17--A",
+  "verdict": "incorrect",
+  "reason": "The answer gives 23/24 September 1660 for the death and news, contradicting the reference dates of 27 March 1667 for the news and the Monday before (25 March) for the death.",
+  "grader": "claude-code:claude-sonnet-5-5",
+  "claude_version": "2.1.197 (Claude Code)",
+  "grading_prompt_version": 1
+}

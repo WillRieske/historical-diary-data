@@ -1,0 +1,8 @@
+{
+  "key": "q30--B",
+  "verdict": "incorrect",
+  "reason": "The answer misses the key change (exact counts of six, seven and nine years, then in 1669 he no longer remembered and guessed ten or eleven), and it wrongly claims the count rose by one year using 1658 as the date.",
+  "grader": "claude-code:claude-sonnet-5-5",
+  "claude_version": "2.1.197 (Claude Code)",
+  "grading_prompt_version": 1
+}

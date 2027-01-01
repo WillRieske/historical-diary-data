@@ -1,0 +1,8 @@
+{
+  "key": "q33--B",
+  "verdict": "correct",
+  "reason": "The answer correctly attributes the remark to Pepys rather than Wheatley, matching the reference, and its quoted line is consistent with the diary's 25 May 1660 entry.",
+  "grader": "claude-code:claude-sonnet-5-5",
+  "claude_version": "2.1.197 (Claude Code)",
+  "grading_prompt_version": 1
+}

@@ -1,0 +1,8 @@
+{
+  "key": "q17--C",
+  "verdict": "incorrect",
+  "reason": "The answer gives the wrong date (14 May 1665 versus 27 March 1667) and says the date of death is not given, but the reference says she died on Monday 25 March.",
+  "grader": "claude-code:claude-sonnet-5-5",
+  "claude_version": "2.1.197 (Claude Code)",
+  "grading_prompt_version": 1
+}

@@ -1,0 +1,8 @@
+{
+  "key": "q05--B",
+  "verdict": "incorrect",
+  "reason": "The answer claims the diary has no passage on this, but the reference shows Pepys called it the most insipid, ridiculous play he ever saw, so it misses the key facts.",
+  "grader": "claude-code:claude-sonnet-5-5",
+  "claude_version": "2.1.197 (Claude Code)",
+  "grading_prompt_version": 1
+}

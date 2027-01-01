@@ -1,0 +1,8 @@
+{
+  "key": "q15--C",
+  "verdict": "incorrect",
+  "reason": "The answer says the diary has no such passage and gives no date, so it misses the reference's key fact of 25 May 1660.",
+  "grader": "claude-code:claude-sonnet-5-5",
+  "claude_version": "2.1.197 (Claude Code)",
+  "grading_prompt_version": 1
+}

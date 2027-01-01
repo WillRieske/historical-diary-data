@@ -1,0 +1,8 @@
+{
+  "key": "q25--B",
+  "verdict": "incorrect",
+  "reason": "The answer gives no correct figures for any year (1,349 for 1664, 4,400 for 1665, over 6,200 for 1666), instead citing an unrelated L20,000 sum and L240, and says 1665 can't be determined.",
+  "grader": "claude-code:claude-sonnet-5-5",
+  "claude_version": "2.1.197 (Claude Code)",
+  "grading_prompt_version": 1
+}

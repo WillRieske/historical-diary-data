@@ -1,0 +1,8 @@
+{
+  "key": "q06--C",
+  "verdict": "correct",
+  "reason": "The answer gives the same key fact as the reference: buyers feared infection because the hair might have been cut from the heads of people who died of the plague.",
+  "grader": "claude-code:claude-sonnet-5-5",
+  "claude_version": "2.1.197 (Claude Code)",
+  "grading_prompt_version": 1
+}

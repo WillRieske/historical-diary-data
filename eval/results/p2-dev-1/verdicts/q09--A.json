@@ -1,0 +1,8 @@
+{
+  "key": "q09--A",
+  "verdict": "incorrect",
+  "reason": "The answer names Will Hewer instead of Jane the maid, and says the hour is not specified, whereas the reference gives about three in the morning.",
+  "grader": "claude-code:claude-sonnet-5-5",
+  "claude_version": "2.1.197 (Claude Code)",
+  "grading_prompt_version": 1
+}
